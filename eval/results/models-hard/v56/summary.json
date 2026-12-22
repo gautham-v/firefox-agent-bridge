@@ -1,0 +1,7122 @@
+{
+  "generated_at": "2026-12-22T17:48:45.166Z",
+  "runs": 108,
+  "rounds": [
+    1,
+    2,
+    3
+  ],
+  "configs": [
+    "claude-sonnet-5-6/low",
+    "claude-sonnet-5-6/medium",
+    "claude-sonnet-5-6/high",
+    "claude-opus-5-6/low",
+    "claude-opus-5-6/medium",
+    "claude-opus-5-6/high"
+  ],
+  "tasks": [
+    "books-no-js",
+    "hockey-no-js",
+    "sudoku-no-js",
+    "tldraw-no-js",
+    "uitp-no-js",
+    "wc-tiebreak"
+  ],
+  "per_config": {
+    "claude-sonnet-5-6/low": {
+      "n": 18,
+      "pass_rate": 0.9444444444444444,
+      "mean_score": 0.9888888888888889,
+      "timeouts": 0,
+      "total_cost_usd": 3.1863404,
+      "cost_per_success_usd": 0.18743178823529413,
+      "time_per_success_s": 47.09235294117647,
+      "tool_calls_by_tool": {
+        "batch": 145,
+        "navigate": 24,
+        "find": 6,
+        "computer": 11,
+        "read_page": 1,
+        "tabs_create_mcp": 4,
+        "form_input": 3,
+        "tabs_close_mcp": 8,
+        "javascript_tool": 6,
+        "resize_window": 1,
+        "get_page_text": 1
+      },
+      "metrics": {
+        "wall_s": {
+          "median": 43.228,
+          "p25": 31.774749999999997,
+          "p75": 51.348749999999995,
+          "iqr": 19.573999999999998,
+          "mean": 44.476111111111116
+        },
+        "first_tool_s": {
+          "median": 1.498,
+          "p25": 1.3845,
+          "p75": 1.8519999999999999,
+          "iqr": 0.4674999999999998,
+          "mean": 1.6048888888888886
+        },
+        "api_s": {
+          "median": 33.697,
+          "p25": 24.159,
+          "p75": 45.845749999999995,
+          "iqr": 21.686749999999996,
+          "mean": 34.20938888888889
+        },
+        "cost_usd": {
+          "median": 0.1651161,
+          "p25": 0.145028775,
+          "p75": 0.204655275,
+          "iqr": 0.0596265,
+          "mean": 0.17701891111111112
+        },
+        "tool_calls": {
+          "median": 9,
+          "p25": 4.25,
+          "p75": 16.75,
+          "iqr": 12.5,
+          "mean": 11.666666666666666
+        },
+        "screenshots": {
+          "median": 0,
+          "p25": 0,
+          "p75": 1,
+          "iqr": 1,
+          "mean": 0.6111111111111112
+        },
+        "screenshot_actions": {
+          "median": 4.5,
+          "p25": 0,
+          "p75": 13.75,
+          "iqr": 13.75,
+          "mean": 7.5
+        },
+        "batch_calls": {
+          "median": 6,
+          "p25": 1,
+          "p75": 13.75,
+          "iqr": 12.75,
+          "mean": 8.055555555555555
+        },
+        "turns": {
+          "median": 10,
+          "p25": 5.25,
+          "p75": 17.75,
+          "iqr": 12.5,
+          "mean": 12.666666666666666
+        },
+        "output_tokens": {
+          "median": 4764.5,
+          "p25": 3821.75,
+          "p75": 5597,
+          "iqr": 1775.25,
+          "mean": 4618.944444444444
+        },
+        "input_tokens": {
+          "median": 15,
+          "p25": 10,
+          "p75": 21.5,
+          "iqr": 11.5,
+          "mean": 20.666666666666668
+        },
+        "cache_read_tokens": {
+          "median": 132879.5,
+          "p25": 80423.25,
+          "p75": 227144.25,
+          "iqr": 146721,
+          "mean": 215305.77777777778
+        },
+        "cache_write_tokens": {
+          "median": 28714.5,
+          "p25": 22294.75,
+          "p75": 32201.25,
+          "iqr": 9906.5,
+          "mean": 27314.38888888889
+        },
+        "total_input_tokens": {
+          "median": 159180,
+          "p25": 103660.25,
+          "p75": 259752,
+          "iqr": 156091.75,
+          "mean": 242640.83333333334
+        },
+        "thinking_blocks": {
+          "median": 5.5,
+          "p25": 2.25,
+          "p75": 8,
+          "iqr": 5.75,
+          "mean": 5.388888888888889
+        },
+        "tool_errors": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.2777777777777778
+        },
+        "repeated_calls": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "retries_after_error": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.1111111111111111
+        },
+        "tool_result_kchars": {
+          "median": 16.988,
+          "p25": 8.09,
+          "p75": 31.9765,
+          "iqr": 23.8865,
+          "mean": 20.215666666666667
+        },
+        "load_other_eval": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "load_siblings": {
+          "median": 2,
+          "p25": 1.69,
+          "p75": 2,
+          "iqr": 0.31000000000000005,
+          "mean": 1.8638888888888892
+        }
+      },
+      "pareto_score_cost": true,
+      "pareto_score_time": false
+    },
+    "claude-sonnet-5-6/medium": {
+      "n": 18,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "timeouts": 0,
+      "total_cost_usd": 3.5084472,
+      "cost_per_success_usd": 0.19491373333333334,
+      "time_per_success_s": 51.91272222222222,
+      "tool_calls_by_tool": {
+        "navigate": 26,
+        "find": 10,
+        "tabs_create_mcp": 10,
+        "computer": 17,
+        "batch": 150,
+        "javascript_tool": 7,
+        "tabs_close_mcp": 7,
+        "read_page": 3,
+        "form_input": 3,
+        "get_page_text": 1
+      },
+      "metrics": {
+        "wall_s": {
+          "median": 50.9875,
+          "p25": 35.05625,
+          "p75": 69.86775,
+          "iqr": 34.8115,
+          "mean": 51.91272222222222
+        },
+        "first_tool_s": {
+          "median": 1.6225,
+          "p25": 1.47975,
+          "p75": 1.74825,
+          "iqr": 0.2685000000000002,
+          "mean": 1.6155555555555556
+        },
+        "api_s": {
+          "median": 42.163,
+          "p25": 26.84825,
+          "p75": 53.369,
+          "iqr": 26.52075,
+          "mean": 41.651944444444446
+        },
+        "cost_usd": {
+          "median": 0.20253695,
+          "p25": 0.16485745,
+          "p75": 0.23940667500000004,
+          "iqr": 0.07454922500000005,
+          "mean": 0.19491373333333334
+        },
+        "tool_calls": {
+          "median": 9,
+          "p25": 5.25,
+          "p75": 16,
+          "iqr": 10.75,
+          "mean": 13
+        },
+        "screenshots": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0.75,
+          "iqr": 0.75,
+          "mean": 0.7777777777777778
+        },
+        "screenshot_actions": {
+          "median": 6,
+          "p25": 0,
+          "p75": 14,
+          "iqr": 14,
+          "mean": 8.38888888888889
+        },
+        "batch_calls": {
+          "median": 6,
+          "p25": 1.25,
+          "p75": 15,
+          "iqr": 13.75,
+          "mean": 8.333333333333334
+        },
+        "turns": {
+          "median": 10,
+          "p25": 6.25,
+          "p75": 17,
+          "iqr": 10.75,
+          "mean": 14
+        },
+        "output_tokens": {
+          "median": 5647.5,
+          "p25": 4104,
+          "p75": 7084.25,
+          "iqr": 2980.25,
+          "mean": 5803.111111111111
+        },
+        "input_tokens": {
+          "median": 16,
+          "p25": 10.5,
+          "p75": 23.5,
+          "iqr": 13,
+          "mean": 22.22222222222222
+        },
+        "cache_read_tokens": {
+          "median": 150959.5,
+          "p25": 70493.75,
+          "p75": 307424,
+          "iqr": 236930.25,
+          "mean": 238501.77777777778
+        },
+        "cache_write_tokens": {
+          "median": 29934,
+          "p25": 22769.25,
+          "p75": 31820.5,
+          "iqr": 9051.25,
+          "mean": 28247
+        },
+        "total_input_tokens": {
+          "median": 179013.5,
+          "p25": 91498.25,
+          "p75": 347393.75,
+          "iqr": 255895.5,
+          "mean": 266771
+        },
+        "thinking_blocks": {
+          "median": 5.5,
+          "p25": 3,
+          "p75": 9,
+          "iqr": 6,
+          "mean": 6.666666666666667
+        },
+        "tool_errors": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.3333333333333333
+        },
+        "repeated_calls": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "retries_after_error": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.2777777777777778
+        },
+        "tool_result_kchars": {
+          "median": 20.262999999999998,
+          "p25": 9.58775,
+          "p75": 27.90125,
+          "iqr": 18.3135,
+          "mean": 19.663444444444437
+        },
+        "load_other_eval": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "load_siblings": {
+          "median": 1.815,
+          "p25": 1.69,
+          "p75": 2,
+          "iqr": 0.31000000000000005,
+          "mean": 1.8016666666666667
+        }
+      },
+      "pareto_score_cost": true,
+      "pareto_score_time": false
+    },
+    "claude-sonnet-5-6/high": {
+      "n": 18,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "timeouts": 0,
+      "total_cost_usd": 3.8638345999999997,
+      "cost_per_success_usd": 0.21465747777777777,
+      "time_per_success_s": 54.592999999999996,
+      "tool_calls_by_tool": {
+        "batch": 155,
+        "find": 8,
+        "navigate": 37,
+        "computer": 17,
+        "tabs_create_mcp": 8,
+        "form_input": 4,
+        "javascript_tool": 8,
+        "tabs_close_mcp": 6,
+        "read_page": 1,
+        "resize_window": 3
+      },
+      "metrics": {
+        "wall_s": {
+          "median": 59.44,
+          "p25": 41.52425,
+          "p75": 63.42525,
+          "iqr": 21.900999999999996,
+          "mean": 54.592999999999996
+        },
+        "first_tool_s": {
+          "median": 1.6135000000000002,
+          "p25": 1.44875,
+          "p75": 1.7865,
+          "iqr": 0.33775,
+          "mean": 1.6431666666666667
+        },
+        "api_s": {
+          "median": 50.3545,
+          "p25": 31.20375,
+          "p75": 56.771,
+          "iqr": 25.56725,
+          "mean": 44.52722222222222
+        },
+        "cost_usd": {
+          "median": 0.20804620000000001,
+          "p25": 0.1759735,
+          "p75": 0.2633553250000001,
+          "iqr": 0.08738182500000008,
+          "mean": 0.21465747777777777
+        },
+        "tool_calls": {
+          "median": 11,
+          "p25": 5,
+          "p75": 21.5,
+          "iqr": 16.5,
+          "mean": 13.722222222222221
+        },
+        "screenshots": {
+          "median": 1,
+          "p25": 0,
+          "p75": 1.75,
+          "iqr": 1.75,
+          "mean": 0.9444444444444444
+        },
+        "screenshot_actions": {
+          "median": 5,
+          "p25": 0,
+          "p75": 14,
+          "iqr": 14,
+          "mean": 8.444444444444445
+        },
+        "batch_calls": {
+          "median": 5.5,
+          "p25": 1,
+          "p75": 14,
+          "iqr": 13,
+          "mean": 8.61111111111111
+        },
+        "turns": {
+          "median": 12,
+          "p25": 6,
+          "p75": 22.5,
+          "iqr": 16.5,
+          "mean": 14.722222222222221
+        },
+        "output_tokens": {
+          "median": 6218.5,
+          "p25": 5043.75,
+          "p75": 7463.25,
+          "iqr": 2419.5,
+          "mean": 6197.444444444444
+        },
+        "input_tokens": {
+          "median": 20,
+          "p25": 10.5,
+          "p75": 28,
+          "iqr": 17.5,
+          "mean": 24.11111111111111
+        },
+        "cache_read_tokens": {
+          "median": 202833,
+          "p25": 84365,
+          "p75": 334761,
+          "iqr": 250396,
+          "mean": 280310.3333333333
+        },
+        "cache_write_tokens": {
+          "median": 32023,
+          "p25": 22315.5,
+          "p75": 40085.25,
+          "iqr": 17769.75,
+          "mean": 31150.944444444445
+        },
+        "total_input_tokens": {
+          "median": 233840,
+          "p25": 105397.75,
+          "p75": 374538,
+          "iqr": 269140.25,
+          "mean": 311485.3888888889
+        },
+        "thinking_blocks": {
+          "median": 6.5,
+          "p25": 2,
+          "p75": 11,
+          "iqr": 9,
+          "mean": 7.444444444444445
+        },
+        "tool_errors": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.2777777777777778
+        },
+        "repeated_calls": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.05555555555555555
+        },
+        "retries_after_error": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.1111111111111111
+        },
+        "tool_result_kchars": {
+          "median": 18.6315,
+          "p25": 10.904499999999999,
+          "p75": 25.88775,
+          "iqr": 14.983250000000002,
+          "mean": 20.965722222222222
+        },
+        "load_other_eval": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "load_siblings": {
+          "median": 2,
+          "p25": 1.8,
+          "p75": 2,
+          "iqr": 0.19999999999999996,
+          "mean": 1.9222222222222223
+        }
+      },
+      "pareto_score_cost": false,
+      "pareto_score_time": false
+    },
+    "claude-opus-5-6/low": {
+      "n": 18,
+      "pass_rate": 0.9444444444444444,
+      "mean_score": 0.9888888888888889,
+      "timeouts": 0,
+      "total_cost_usd": 6.604194400000002,
+      "cost_per_success_usd": 0.38848202352941186,
+      "time_per_success_s": 42.398705882352935,
+      "tool_calls_by_tool": {
+        "navigate": 48,
+        "javascript_tool": 3,
+        "batch": 102,
+        "tabs_close_mcp": 6,
+        "get_page_text": 9,
+        "tabs_context_mcp": 3,
+        "tabs_create_mcp": 14,
+        "computer": 65,
+        "form_input": 5,
+        "read_page": 5,
+        "resize_window": 6,
+        "find": 4
+      },
+      "metrics": {
+        "wall_s": {
+          "median": 40.057,
+          "p25": 21.188000000000002,
+          "p75": 55.16875,
+          "iqr": 33.98075,
+          "mean": 40.04322222222222
+        },
+        "first_tool_s": {
+          "median": 2.0860000000000003,
+          "p25": 2.0415,
+          "p75": 2.6325,
+          "iqr": 0.5909999999999997,
+          "mean": 2.2933333333333334
+        },
+        "api_s": {
+          "median": 36.1355,
+          "p25": 18.49075,
+          "p75": 41.3925,
+          "iqr": 22.90175,
+          "mean": 33.70944444444445
+        },
+        "cost_usd": {
+          "median": 0.290675,
+          "p25": 0.21251935,
+          "p75": 0.4537319,
+          "iqr": 0.24121255000000003,
+          "mean": 0.36689968888888896
+        },
+        "tool_calls": {
+          "median": 7,
+          "p25": 3.25,
+          "p75": 22.75,
+          "iqr": 19.5,
+          "mean": 15
+        },
+        "screenshots": {
+          "median": 1,
+          "p25": 0,
+          "p75": 2.75,
+          "iqr": 2.75,
+          "mean": 3.1666666666666665
+        },
+        "screenshot_actions": {
+          "median": 5,
+          "p25": 0,
+          "p75": 13.5,
+          "iqr": 13.5,
+          "mean": 8.277777777777779
+        },
+        "batch_calls": {
+          "median": 2.5,
+          "p25": 0,
+          "p75": 11.25,
+          "iqr": 11.25,
+          "mean": 5.666666666666667
+        },
+        "turns": {
+          "median": 8,
+          "p25": 4.25,
+          "p75": 23.75,
+          "iqr": 19.5,
+          "mean": 16
+        },
+        "output_tokens": {
+          "median": 4111,
+          "p25": 2212.75,
+          "p75": 4745.25,
+          "iqr": 2532.5,
+          "mean": 3903
+        },
+        "input_tokens": {
+          "median": 11,
+          "p25": 6,
+          "p75": 16,
+          "iqr": 10,
+          "mean": 11.555555555555555
+        },
+        "cache_read_tokens": {
+          "median": 105957.5,
+          "p25": 41969.5,
+          "p75": 179283.75,
+          "iqr": 137314.25,
+          "mean": 135611.77777777778
+        },
+        "cache_write_tokens": {
+          "median": 26790.5,
+          "p25": 19727.5,
+          "p75": 38746.5,
+          "iqr": 19019,
+          "mean": 32708.88888888889
+        },
+        "total_input_tokens": {
+          "median": 133816,
+          "p25": 61593.5,
+          "p75": 221279.25,
+          "iqr": 159685.75,
+          "mean": 168332.22222222222
+        },
+        "thinking_blocks": {
+          "median": 2.5,
+          "p25": 1,
+          "p75": 5,
+          "iqr": 4,
+          "mean": 3.2777777777777777
+        },
+        "tool_errors": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.3333333333333333
+        },
+        "repeated_calls": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.6666666666666666
+        },
+        "retries_after_error": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.1111111111111111
+        },
+        "tool_result_kchars": {
+          "median": 30.872,
+          "p25": 9.726500000000001,
+          "p75": 35.261250000000004,
+          "iqr": 25.534750000000003,
+          "mean": 28.19388888888889
+        },
+        "load_other_eval": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "load_siblings": {
+          "median": 2,
+          "p25": 2,
+          "p75": 2,
+          "iqr": 0,
+          "mean": 1.901111111111111
+        }
+      },
+      "pareto_score_cost": false,
+      "pareto_score_time": true
+    },
+    "claude-opus-5-6/medium": {
+      "n": 18,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "timeouts": 0,
+      "total_cost_usd": 6.584141600000001,
+      "cost_per_success_usd": 0.3657856444444445,
+      "time_per_success_s": 41.37544444444445,
+      "tool_calls_by_tool": {
+        "navigate": 33,
+        "computer": 25,
+        "batch": 137,
+        "find": 3,
+        "get_page_text": 9,
+        "tabs_close_mcp": 6,
+        "read_page": 7,
+        "form_input": 2,
+        "resize_window": 5,
+        "javascript_tool": 5,
+        "tabs_context_mcp": 3,
+        "tabs_create_mcp": 14
+      },
+      "metrics": {
+        "wall_s": {
+          "median": 42.7625,
+          "p25": 23.391750000000002,
+          "p75": 57.193250000000006,
+          "iqr": 33.801500000000004,
+          "mean": 41.37544444444445
+        },
+        "first_tool_s": {
+          "median": 2.2005,
+          "p25": 2.04275,
+          "p75": 2.6475,
+          "iqr": 0.6047500000000001,
+          "mean": 2.3246111111111114
+        },
+        "api_s": {
+          "median": 34.702,
+          "p25": 20.1965,
+          "p75": 44.795,
+          "iqr": 24.5985,
+          "mean": 34.46211111111111
+        },
+        "cost_usd": {
+          "median": 0.2862941,
+          "p25": 0.2073835,
+          "p75": 0.5285843499999999,
+          "iqr": 0.3212008499999999,
+          "mean": 0.3657856444444445
+        },
+        "tool_calls": {
+          "median": 8.5,
+          "p25": 5,
+          "p75": 25.25,
+          "iqr": 20.25,
+          "mean": 13.833333333333334
+        },
+        "screenshots": {
+          "median": 0.5,
+          "p25": 0,
+          "p75": 2,
+          "iqr": 2,
+          "mean": 1.3888888888888888
+        },
+        "screenshot_actions": {
+          "median": 4.5,
+          "p25": 0,
+          "p75": 16.75,
+          "iqr": 16.75,
+          "mean": 8.833333333333334
+        },
+        "batch_calls": {
+          "median": 4,
+          "p25": 0,
+          "p75": 16,
+          "iqr": 16,
+          "mean": 7.611111111111111
+        },
+        "turns": {
+          "median": 9.5,
+          "p25": 6,
+          "p75": 26.25,
+          "iqr": 20.25,
+          "mean": 14.833333333333334
+        },
+        "output_tokens": {
+          "median": 4114.5,
+          "p25": 2470.25,
+          "p75": 5246.25,
+          "iqr": 2776,
+          "mean": 4050.9444444444443
+        },
+        "input_tokens": {
+          "median": 11,
+          "p25": 6,
+          "p75": 15.5,
+          "iqr": 9.5,
+          "mean": 11.444444444444445
+        },
+        "cache_read_tokens": {
+          "median": 88520.5,
+          "p25": 41191.25,
+          "p75": 249155.25,
+          "iqr": 207964,
+          "mean": 137322.66666666666
+        },
+        "cache_write_tokens": {
+          "median": 27761.5,
+          "p25": 16694.75,
+          "p75": 44826,
+          "iqr": 28131.25,
+          "mean": 32157.055555555555
+        },
+        "total_input_tokens": {
+          "median": 114781,
+          "p25": 60996.25,
+          "p75": 295639.75,
+          "iqr": 234643.5,
+          "mean": 169491.16666666666
+        },
+        "thinking_blocks": {
+          "median": 2,
+          "p25": 1,
+          "p75": 4.75,
+          "iqr": 3.75,
+          "mean": 2.888888888888889
+        },
+        "tool_errors": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.2777777777777778
+        },
+        "repeated_calls": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.7222222222222222
+        },
+        "retries_after_error": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.2222222222222222
+        },
+        "tool_result_kchars": {
+          "median": 28.2555,
+          "p25": 11.442,
+          "p75": 38.97425,
+          "iqr": 27.532249999999998,
+          "mean": 26.272833333333338
+        },
+        "load_other_eval": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "load_siblings": {
+          "median": 2,
+          "p25": 1.85,
+          "p75": 2,
+          "iqr": 0.1499999999999999,
+          "mean": 1.9161111111111113
+        }
+      },
+      "pareto_score_cost": false,
+      "pareto_score_time": true
+    },
+    "claude-opus-5-6/high": {
+      "n": 18,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "timeouts": 0,
+      "total_cost_usd": 6.542419399999998,
+      "cost_per_success_usd": 0.36346774444444435,
+      "time_per_success_s": 44.09433333333333,
+      "tool_calls_by_tool": {
+        "tabs_context_mcp": 3,
+        "tabs_create_mcp": 7,
+        "batch": 126,
+        "computer": 18,
+        "get_page_text": 8,
+        "form_input": 7,
+        "navigate": 25,
+        "find": 9,
+        "javascript_tool": 6,
+        "tabs_close_mcp": 5,
+        "read_page": 11,
+        "resize_window": 3
+      },
+      "metrics": {
+        "wall_s": {
+          "median": 47.459,
+          "p25": 27.3295,
+          "p75": 58.144999999999996,
+          "iqr": 30.815499999999997,
+          "mean": 44.09433333333333
+        },
+        "first_tool_s": {
+          "median": 2.293,
+          "p25": 2.1005,
+          "p75": 2.64925,
+          "iqr": 0.5487500000000001,
+          "mean": 2.3652777777777776
+        },
+        "api_s": {
+          "median": 42.301,
+          "p25": 24.268500000000003,
+          "p75": 50.17375,
+          "iqr": 25.905249999999995,
+          "mean": 37.12427777777778
+        },
+        "cost_usd": {
+          "median": 0.3247495,
+          "p25": 0.2143418,
+          "p75": 0.5233656,
+          "iqr": 0.30902379999999996,
+          "mean": 0.36346774444444435
+        },
+        "tool_calls": {
+          "median": 9,
+          "p25": 3.25,
+          "p75": 20.5,
+          "iqr": 17.25,
+          "mean": 12.666666666666666
+        },
+        "screenshots": {
+          "median": 1,
+          "p25": 0,
+          "p75": 1,
+          "iqr": 1,
+          "mean": 1
+        },
+        "screenshot_actions": {
+          "median": 5,
+          "p25": 0,
+          "p75": 15.25,
+          "iqr": 15.25,
+          "mean": 8.055555555555555
+        },
+        "batch_calls": {
+          "median": 4.5,
+          "p25": 0.25,
+          "p75": 13.5,
+          "iqr": 13.25,
+          "mean": 7
+        },
+        "turns": {
+          "median": 10,
+          "p25": 4.25,
+          "p75": 21.5,
+          "iqr": 17.25,
+          "mean": 13.666666666666666
+        },
+        "output_tokens": {
+          "median": 4787,
+          "p25": 2972.25,
+          "p75": 5877.75,
+          "iqr": 2905.5,
+          "mean": 4350.777777777777
+        },
+        "input_tokens": {
+          "median": 12,
+          "p25": 6.5,
+          "p75": 19.5,
+          "iqr": 13,
+          "mean": 12.666666666666666
+        },
+        "cache_read_tokens": {
+          "median": 104727.5,
+          "p25": 42867.75,
+          "p75": 246750.5,
+          "iqr": 203882.75,
+          "mean": 140892.05555555556
+        },
+        "cache_write_tokens": {
+          "median": 28895,
+          "p25": 16565.5,
+          "p75": 44829,
+          "iqr": 28263.5,
+          "mean": 31027.88888888889
+        },
+        "total_input_tokens": {
+          "median": 132624,
+          "p25": 61188.5,
+          "p75": 291691.5,
+          "iqr": 230503,
+          "mean": 171932.61111111112
+        },
+        "thinking_blocks": {
+          "median": 3.5,
+          "p25": 1,
+          "p75": 5,
+          "iqr": 4,
+          "mean": 3.4444444444444446
+        },
+        "tool_errors": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.3888888888888889
+        },
+        "repeated_calls": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.3333333333333333
+        },
+        "retries_after_error": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0.2222222222222222
+        },
+        "tool_result_kchars": {
+          "median": 31.102,
+          "p25": 11.30975,
+          "p75": 34.706,
+          "iqr": 23.396250000000002,
+          "mean": 24.633222222222223
+        },
+        "load_other_eval": {
+          "median": 0,
+          "p25": 0,
+          "p75": 0,
+          "iqr": 0,
+          "mean": 0
+        },
+        "load_siblings": {
+          "median": 2,
+          "p25": 1.8125,
+          "p75": 2,
+          "iqr": 0.1875,
+          "mean": 1.8983333333333334
+        }
+      },
+      "pareto_score_cost": false,
+      "pareto_score_time": false
+    }
+  },
+  "per_task_config": {
+    "books-no-js": {
+      "claude-sonnet-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5983356,
+        "cost_per_success_usd": 0.1994452,
+        "time_per_success_s": 42.312333333333335,
+        "tool_calls_by_tool": {
+          "navigate": 5,
+          "batch": 43,
+          "resize_window": 1,
+          "computer": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 40.972,
+            "p25": 40.7265,
+            "p75": 43.228,
+            "iqr": 2.5015,
+            "mean": 42.312333333333335
+          },
+          "first_tool_s": {
+            "median": 1.503,
+            "p25": 1.498,
+            "p75": 1.661,
+            "iqr": 0.16300000000000003,
+            "mean": 1.6050000000000002
+          },
+          "api_s": {
+            "median": 33.091,
+            "p25": 32.5205,
+            "p75": 34.4525,
+            "iqr": 1.9320000000000022,
+            "mean": 33.61833333333333
+          },
+          "cost_usd": {
+            "median": 0.199305,
+            "p25": 0.19594845,
+            "p75": 0.20287185000000002,
+            "iqr": 0.006923400000000024,
+            "mean": 0.1994452
+          },
+          "tool_calls": {
+            "median": 17,
+            "p25": 16.5,
+            "p75": 17,
+            "iqr": 0.5,
+            "mean": 16.666666666666668
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 13,
+            "p25": 12.5,
+            "p75": 13.5,
+            "iqr": 1,
+            "mean": 13
+          },
+          "batch_calls": {
+            "median": 14,
+            "p25": 13.5,
+            "p75": 15,
+            "iqr": 1.5,
+            "mean": 14.333333333333334
+          },
+          "turns": {
+            "median": 18,
+            "p25": 17.5,
+            "p75": 18,
+            "iqr": 0.5,
+            "mean": 17.666666666666668
+          },
+          "output_tokens": {
+            "median": 4716,
+            "p25": 4480.5,
+            "p75": 4771,
+            "iqr": 290.5,
+            "mean": 4595.666666666667
+          },
+          "input_tokens": {
+            "median": 20,
+            "p25": 19,
+            "p75": 21,
+            "iqr": 2,
+            "mean": 20
+          },
+          "cache_read_tokens": {
+            "median": 219027,
+            "p25": 214683,
+            "p75": 224438.5,
+            "iqr": 9755.5,
+            "mean": 219738.66666666666
+          },
+          "cache_write_tokens": {
+            "median": 32267,
+            "p25": 32135.5,
+            "p75": 33301,
+            "iqr": 1165.5,
+            "mean": 32868.666666666664
+          },
+          "total_input_tokens": {
+            "median": 253380,
+            "p25": 248003,
+            "p75": 257628,
+            "iqr": 9625,
+            "mean": 252627.33333333334
+          },
+          "thinking_blocks": {
+            "median": 7,
+            "p25": 7,
+            "p75": 7.5,
+            "iqr": 0.5,
+            "mean": 7.333333333333333
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 12.043,
+            "p25": 11.2305,
+            "p75": 13.2725,
+            "iqr": 2.0420000000000016,
+            "mean": 12.321
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.67,
+            "p25": 1.67,
+            "p75": 1.71,
+            "iqr": 0.040000000000000036,
+            "mean": 1.6966666666666665
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": true
+      },
+      "claude-sonnet-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.6877984,
+        "cost_per_success_usd": 0.22926613333333334,
+        "time_per_success_s": 47.00033333333332,
+        "tool_calls_by_tool": {
+          "navigate": 4,
+          "batch": 46
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 46.407,
+            "p25": 45.942499999999995,
+            "p75": 47.7615,
+            "iqr": 1.8190000000000026,
+            "mean": 47.00033333333332
+          },
+          "first_tool_s": {
+            "median": 1.63,
+            "p25": 1.5499999999999998,
+            "p75": 1.6804999999999999,
+            "iqr": 0.13050000000000006,
+            "mean": 1.6103333333333332
+          },
+          "api_s": {
+            "median": 37.914,
+            "p25": 37.7885,
+            "p75": 39.354,
+            "iqr": 1.5655000000000001,
+            "mean": 38.79033333333333
+          },
+          "cost_usd": {
+            "median": 0.24216970000000004,
+            "p25": 0.22006055000000002,
+            "p75": 0.24492350000000002,
+            "iqr": 0.024862949999999995,
+            "mean": 0.22926613333333334
+          },
+          "tool_calls": {
+            "median": 16,
+            "p25": 16,
+            "p75": 17,
+            "iqr": 1,
+            "mean": 16.666666666666668
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 14,
+            "p25": 13.5,
+            "p75": 14,
+            "iqr": 0.5,
+            "mean": 13.666666666666666
+          },
+          "batch_calls": {
+            "median": 15,
+            "p25": 15,
+            "p75": 15.5,
+            "iqr": 0.5,
+            "mean": 15.333333333333334
+          },
+          "turns": {
+            "median": 17,
+            "p25": 17,
+            "p75": 18,
+            "iqr": 1,
+            "mean": 17.666666666666668
+          },
+          "output_tokens": {
+            "median": 5061,
+            "p25": 5051.5,
+            "p75": 5402,
+            "iqr": 350.5,
+            "mean": 5282
+          },
+          "input_tokens": {
+            "median": 20,
+            "p25": 20,
+            "p75": 22,
+            "iqr": 2,
+            "mean": 21.333333333333332
+          },
+          "cache_read_tokens": {
+            "median": 252917,
+            "p25": 230475.5,
+            "p75": 289255,
+            "iqr": 58779.5,
+            "mean": 262181.3333333333
+          },
+          "cache_write_tokens": {
+            "median": 39410,
+            "p25": 35541,
+            "p75": 40483.5,
+            "iqr": 4942.5,
+            "mean": 37546.333333333336
+          },
+          "total_input_tokens": {
+            "median": 294494,
+            "p25": 267110,
+            "p75": 329760.5,
+            "iqr": 62650.5,
+            "mean": 299749
+          },
+          "thinking_blocks": {
+            "median": 8,
+            "p25": 8,
+            "p75": 8.5,
+            "iqr": 0.5,
+            "mean": 8.333333333333334
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 28.513,
+            "p25": 18.994500000000002,
+            "p75": 28.814,
+            "iqr": 9.819499999999998,
+            "mean": 22.368
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.75,
+            "p25": 1.5,
+            "p75": 1.875,
+            "iqr": 0.375,
+            "mean": 1.6666666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.8074711000000001,
+        "cost_per_success_usd": 0.26915703333333335,
+        "time_per_success_s": 58.92466666666667,
+        "tool_calls_by_tool": {
+          "navigate": 10,
+          "read_page": 1,
+          "resize_window": 3,
+          "computer": 4,
+          "batch": 44,
+          "find": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 61.099,
+            "p25": 56.658,
+            "p75": 62.278499999999994,
+            "iqr": 5.620499999999993,
+            "mean": 58.92466666666667
+          },
+          "first_tool_s": {
+            "median": 1.803,
+            "p25": 1.7005,
+            "p75": 2.0149999999999997,
+            "iqr": 0.3144999999999998,
+            "mean": 1.8759999999999997
+          },
+          "api_s": {
+            "median": 50.643,
+            "p25": 46.6105,
+            "p75": 51.567499999999995,
+            "iqr": 4.956999999999994,
+            "mean": 48.571
+          },
+          "cost_usd": {
+            "median": 0.2679060000000001,
+            "p25": 0.25880465,
+            "p75": 0.2788839000000001,
+            "iqr": 0.02007925000000005,
+            "mean": 0.26915703333333335
+          },
+          "tool_calls": {
+            "median": 22,
+            "p25": 21,
+            "p75": 22.5,
+            "iqr": 1.5,
+            "mean": 21.666666666666668
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 1,
+            "p75": 2,
+            "iqr": 1,
+            "mean": 1.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 14,
+            "p25": 14,
+            "p75": 14.5,
+            "iqr": 0.5,
+            "mean": 14.333333333333334
+          },
+          "batch_calls": {
+            "median": 14,
+            "p25": 14,
+            "p75": 15,
+            "iqr": 1,
+            "mean": 14.666666666666666
+          },
+          "turns": {
+            "median": 23,
+            "p25": 22,
+            "p75": 23.5,
+            "iqr": 1.5,
+            "mean": 22.666666666666668
+          },
+          "output_tokens": {
+            "median": 6773,
+            "p25": 6266,
+            "p75": 7061.5,
+            "iqr": 795.5,
+            "mean": 6627.333333333333
+          },
+          "input_tokens": {
+            "median": 26,
+            "p25": 25,
+            "p75": 27,
+            "iqr": 2,
+            "mean": 26
+          },
+          "cache_read_tokens": {
+            "median": 335900,
+            "p25": 332956.5,
+            "p75": 377129,
+            "iqr": 44172.5,
+            "mean": 361423.6666666667
+          },
+          "cache_write_tokens": {
+            "median": 40192,
+            "p25": 39978.5,
+            "p75": 42626,
+            "iqr": 2647.5,
+            "mean": 41672.333333333336
+          },
+          "total_input_tokens": {
+            "median": 376116,
+            "p25": 372960,
+            "p75": 419781,
+            "iqr": 46821,
+            "mean": 403122
+          },
+          "thinking_blocks": {
+            "median": 10,
+            "p25": 9,
+            "p75": 10.5,
+            "iqr": 1.5,
+            "mean": 9.666666666666666
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 15.392,
+            "p25": 14.902999999999999,
+            "p75": 20.8565,
+            "iqr": 5.953500000000002,
+            "mean": 18.709
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.8,
+            "p25": 1.8,
+            "p75": 1.9,
+            "iqr": 0.09999999999999987,
+            "mean": 1.8666666666666665
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 2.13451,
+        "cost_per_success_usd": 0.7115033333333334,
+        "time_per_success_s": 59.306000000000004,
+        "tool_calls_by_tool": {
+          "navigate": 35,
+          "read_page": 3,
+          "computer": 46,
+          "resize_window": 6,
+          "find": 4,
+          "batch": 30
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 59.487,
+            "p25": 51.289500000000004,
+            "p75": 67.413,
+            "iqr": 16.123499999999993,
+            "mean": 59.306000000000004
+          },
+          "first_tool_s": {
+            "median": 2.744,
+            "p25": 2.341,
+            "p75": 2.848,
+            "iqr": 0.5069999999999997,
+            "mean": 2.5446666666666666
+          },
+          "api_s": {
+            "median": 54.413,
+            "p25": 45.7625,
+            "p75": 57.705,
+            "iqr": 11.942499999999995,
+            "mean": 50.840666666666664
+          },
+          "cost_usd": {
+            "median": 0.796916,
+            "p25": 0.6316573999999999,
+            "p75": 0.8340556,
+            "iqr": 0.20239820000000008,
+            "mean": 0.7115033333333334
+          },
+          "tool_calls": {
+            "median": 46,
+            "p25": 32.5,
+            "p75": 52.5,
+            "iqr": 20,
+            "mean": 41.333333333333336
+          },
+          "screenshots": {
+            "median": 14,
+            "p25": 8,
+            "p75": 18,
+            "iqr": 10,
+            "mean": 12.666666666666666
+          },
+          "screenshot_actions": {
+            "median": 25,
+            "p25": 19.5,
+            "p75": 27,
+            "iqr": 7.5,
+            "mean": 22.666666666666668
+          },
+          "batch_calls": {
+            "median": 12,
+            "p25": 7.5,
+            "p75": 13.5,
+            "iqr": 6,
+            "mean": 10
+          },
+          "turns": {
+            "median": 47,
+            "p25": 33.5,
+            "p75": 53.5,
+            "iqr": 20,
+            "mean": 42.333333333333336
+          },
+          "output_tokens": {
+            "median": 6660,
+            "p25": 5486.5,
+            "p75": 7054.5,
+            "iqr": 1568,
+            "mean": 6140.666666666667
+          },
+          "input_tokens": {
+            "median": 16,
+            "p25": 15,
+            "p75": 17,
+            "iqr": 2,
+            "mean": 16
+          },
+          "cache_read_tokens": {
+            "median": 363016,
+            "p25": 272795,
+            "p75": 373728,
+            "iqr": 100933,
+            "mean": 310010
+          },
+          "cache_write_tokens": {
+            "median": 71372,
+            "p25": 57159,
+            "p75": 77269,
+            "iqr": 20110,
+            "mean": 65828
+          },
+          "total_input_tokens": {
+            "median": 446198,
+            "p25": 335866,
+            "p75": 451014,
+            "iqr": 115148,
+            "mean": 375854
+          },
+          "thinking_blocks": {
+            "median": 5,
+            "p25": 4,
+            "p75": 5.5,
+            "iqr": 1.5,
+            "mean": 4.666666666666667
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 51.802,
+            "p25": 43.442,
+            "p75": 61.2685,
+            "iqr": 17.826500000000003,
+            "mean": 52.53966666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 2.1083901999999997,
+        "cost_per_success_usd": 0.7027967333333333,
+        "time_per_success_s": 63.254999999999995,
+        "tool_calls_by_tool": {
+          "navigate": 12,
+          "read_page": 3,
+          "resize_window": 5,
+          "computer": 15,
+          "find": 2,
+          "batch": 65
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 65.947,
+            "p25": 58.521,
+            "p75": 69.33500000000001,
+            "iqr": 10.814000000000007,
+            "mean": 63.254999999999995
+          },
+          "first_tool_s": {
+            "median": 2.801,
+            "p25": 2.4445,
+            "p75": 2.8075,
+            "iqr": 0.363,
+            "mean": 2.5676666666666668
+          },
+          "api_s": {
+            "median": 58.704,
+            "p25": 51.7345,
+            "p75": 59.909,
+            "iqr": 8.174500000000002,
+            "mean": 54.861
+          },
+          "cost_usd": {
+            "median": 0.7468072,
+            "p25": 0.6744667,
+            "p75": 0.7531319999999999,
+            "iqr": 0.07866529999999994,
+            "mean": 0.7027967333333333
+          },
+          "tool_calls": {
+            "median": 35,
+            "p25": 30.5,
+            "p75": 38,
+            "iqr": 7.5,
+            "mean": 34
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 2,
+            "p75": 6.5,
+            "iqr": 4.5,
+            "mean": 5
+          },
+          "screenshot_actions": {
+            "median": 28,
+            "p25": 25,
+            "p75": 28,
+            "iqr": 3,
+            "mean": 26
+          },
+          "batch_calls": {
+            "median": 20,
+            "p25": 19,
+            "p75": 23.5,
+            "iqr": 4.5,
+            "mean": 21.666666666666668
+          },
+          "turns": {
+            "median": 36,
+            "p25": 31.5,
+            "p75": 39,
+            "iqr": 7.5,
+            "mean": 35
+          },
+          "output_tokens": {
+            "median": 7528,
+            "p25": 6453,
+            "p75": 7544.5,
+            "iqr": 1091.5,
+            "mean": 6822.333333333333
+          },
+          "input_tokens": {
+            "median": 16,
+            "p25": 15,
+            "p75": 17,
+            "iqr": 2,
+            "mean": 16
+          },
+          "cache_read_tokens": {
+            "median": 337004,
+            "p25": 286757.5,
+            "p75": 341030,
+            "iqr": 54272.5,
+            "mean": 306190.3333333333
+          },
+          "cache_write_tokens": {
+            "median": 65813,
+            "p25": 60857,
+            "p75": 66746,
+            "iqr": 5889,
+            "mean": 63131
+          },
+          "total_input_tokens": {
+            "median": 404699,
+            "p25": 348562.5,
+            "p75": 407793,
+            "iqr": 59230.5,
+            "mean": 369337.3333333333
+          },
+          "thinking_blocks": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 5.5,
+            "iqr": 1,
+            "mean": 5
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 41.072,
+            "p25": 34.831500000000005,
+            "p75": 46.098,
+            "iqr": 11.266499999999994,
+            "mean": 40.26233333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.8,
+            "p25": 1.7000000000000002,
+            "p75": 1.9,
+            "iqr": 0.19999999999999973,
+            "mean": 1.8
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 1.7118004,
+        "cost_per_success_usd": 0.5706001333333334,
+        "time_per_success_s": 56.79,
+        "tool_calls_by_tool": {
+          "navigate": 6,
+          "batch": 47,
+          "computer": 5,
+          "get_page_text": 2,
+          "find": 8,
+          "read_page": 2,
+          "resize_window": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 57.278,
+            "p25": 54.587,
+            "p75": 59.236999999999995,
+            "iqr": 4.6499999999999915,
+            "mean": 56.79
+          },
+          "first_tool_s": {
+            "median": 2.151,
+            "p25": 2.0235,
+            "p75": 2.3674999999999997,
+            "iqr": 0.34399999999999986,
+            "mean": 2.2103333333333333
+          },
+          "api_s": {
+            "median": 51.849,
+            "p25": 48.4525,
+            "p75": 53.32299999999999,
+            "iqr": 4.870499999999993,
+            "mean": 50.56733333333333
+          },
+          "cost_usd": {
+            "median": 0.5765528,
+            "p25": 0.5335030000000001,
+            "p75": 0.6106735999999999,
+            "iqr": 0.07717059999999987,
+            "mean": 0.5706001333333334
+          },
+          "tool_calls": {
+            "median": 23,
+            "p25": 21,
+            "p75": 27,
+            "iqr": 6,
+            "mean": 24.333333333333332
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2,
+            "iqr": 0.5,
+            "mean": 1.6666666666666667
+          },
+          "screenshot_actions": {
+            "median": 21,
+            "p25": 17,
+            "p75": 22,
+            "iqr": 5,
+            "mean": 19
+          },
+          "batch_calls": {
+            "median": 14,
+            "p25": 13,
+            "p75": 17.5,
+            "iqr": 4.5,
+            "mean": 15.666666666666666
+          },
+          "turns": {
+            "median": 24,
+            "p25": 22,
+            "p75": 28,
+            "iqr": 6,
+            "mean": 25.333333333333332
+          },
+          "output_tokens": {
+            "median": 6195,
+            "p25": 5699.5,
+            "p75": 6417.5,
+            "iqr": 718,
+            "mean": 6013
+          },
+          "input_tokens": {
+            "median": 16,
+            "p25": 16,
+            "p75": 17,
+            "iqr": 1,
+            "mean": 16.666666666666668
+          },
+          "cache_read_tokens": {
+            "median": 255804,
+            "p25": 226555,
+            "p75": 257498,
+            "iqr": 30943,
+            "mean": 237434
+          },
+          "cache_write_tokens": {
+            "median": 49065,
+            "p25": 46210.5,
+            "p75": 53844.5,
+            "iqr": 7634,
+            "mean": 50348.333333333336
+          },
+          "total_input_tokens": {
+            "median": 304887,
+            "p25": 272782.5,
+            "p75": 311359.5,
+            "iqr": 38577,
+            "mean": 287799
+          },
+          "thinking_blocks": {
+            "median": 4,
+            "p25": 4,
+            "p75": 5,
+            "iqr": 1,
+            "mean": 4.666666666666667
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 33.038,
+            "p25": 32.632999999999996,
+            "p75": 35.995,
+            "iqr": 3.362000000000002,
+            "mean": 34.739333333333335
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      }
+    },
+    "hockey-no-js": {
+      "claude-sonnet-5-6/low": {
+        "n": 3,
+        "pass_rate": 0.6666666666666666,
+        "mean_score": 0.9333333333333332,
+        "timeouts": 0,
+        "total_cost_usd": 0.5003127999999999,
+        "cost_per_success_usd": 0.25015639999999995,
+        "time_per_success_s": 47.622499999999995,
+        "tool_calls_by_tool": {
+          "navigate": 11,
+          "batch": 9,
+          "tabs_create_mcp": 2,
+          "tabs_close_mcp": 5
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 32.434,
+            "p25": 31.293999999999997,
+            "p75": 32.5455,
+            "iqr": 1.2515,
+            "mean": 31.74833333333333
+          },
+          "first_tool_s": {
+            "median": 1.283,
+            "p25": 1.2755,
+            "p75": 1.3864999999999998,
+            "iqr": 0.11099999999999977,
+            "mean": 1.3470000000000002
+          },
+          "api_s": {
+            "median": 23.989,
+            "p25": 23.191499999999998,
+            "p75": 24.329,
+            "iqr": 1.1375000000000028,
+            "mean": 23.683999999999997
+          },
+          "cost_usd": {
+            "median": 0.1694606,
+            "p25": 0.16417585,
+            "p75": 0.17071084999999997,
+            "iqr": 0.0065349999999999575,
+            "mean": 0.1667709333333333
+          },
+          "tool_calls": {
+            "median": 9,
+            "p25": 8.5,
+            "p75": 9.5,
+            "iqr": 1,
+            "mean": 9
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 4,
+            "iqr": 2.5,
+            "mean": 3
+          },
+          "turns": {
+            "median": 10,
+            "p25": 9.5,
+            "p75": 10.5,
+            "iqr": 1,
+            "mean": 10
+          },
+          "output_tokens": {
+            "median": 3789,
+            "p25": 3771.5,
+            "p75": 3854.5,
+            "iqr": 83,
+            "mean": 3821
+          },
+          "input_tokens": {
+            "median": 12,
+            "p25": 12,
+            "p75": 12,
+            "iqr": 0,
+            "mean": 12
+          },
+          "cache_read_tokens": {
+            "median": 104011,
+            "p25": 102211,
+            "p75": 109288.5,
+            "iqr": 7077.5,
+            "mean": 106329.33333333333
+          },
+          "cache_write_tokens": {
+            "median": 29695,
+            "p25": 28714.5,
+            "p75": 30347,
+            "iqr": 1632.5,
+            "mean": 29476
+          },
+          "total_input_tokens": {
+            "median": 135022,
+            "p25": 131589.5,
+            "p75": 139647.5,
+            "iqr": 8058,
+            "mean": 135817.33333333334
+          },
+          "thinking_blocks": {
+            "median": 3,
+            "p25": 3,
+            "p75": 3.5,
+            "iqr": 0.5,
+            "mean": 3.3333333333333335
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 38.362,
+            "p25": 36.536,
+            "p75": 39.691500000000005,
+            "iqr": 3.1555000000000035,
+            "mean": 38.031000000000006
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5117472999999999,
+        "cost_per_success_usd": 0.1705824333333333,
+        "time_per_success_s": 34.31433333333334,
+        "tool_calls_by_tool": {
+          "navigate": 6,
+          "batch": 8,
+          "tabs_close_mcp": 4,
+          "tabs_create_mcp": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 34.732,
+            "p25": 33.457,
+            "p75": 35.3805,
+            "iqr": 1.923499999999997,
+            "mean": 34.31433333333334
+          },
+          "first_tool_s": {
+            "median": 1.398,
+            "p25": 1.319,
+            "p75": 1.6655,
+            "iqr": 0.34650000000000003,
+            "mean": 1.5236666666666665
+          },
+          "api_s": {
+            "median": 26.618,
+            "p25": 25.299999999999997,
+            "p75": 27.0785,
+            "iqr": 1.778500000000001,
+            "mean": 26.046333333333333
+          },
+          "cost_usd": {
+            "median": 0.1735546,
+            "p25": 0.16775649999999998,
+            "p75": 0.17489445,
+            "iqr": 0.007137950000000032,
+            "mean": 0.1705824333333333
+          },
+          "tool_calls": {
+            "median": 7,
+            "p25": 6,
+            "p75": 7,
+            "iqr": 1,
+            "mean": 6.333333333333333
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 3,
+            "p25": 2.5,
+            "p75": 3,
+            "iqr": 0.5,
+            "mean": 2.6666666666666665
+          },
+          "turns": {
+            "median": 8,
+            "p25": 7,
+            "p75": 8,
+            "iqr": 1,
+            "mean": 7.333333333333333
+          },
+          "output_tokens": {
+            "median": 4076,
+            "p25": 4003.5,
+            "p75": 4132,
+            "iqr": 128.5,
+            "mean": 4065
+          },
+          "input_tokens": {
+            "median": 12,
+            "p25": 12,
+            "p75": 12,
+            "iqr": 0,
+            "mean": 12
+          },
+          "cache_read_tokens": {
+            "median": 115066,
+            "p25": 107935,
+            "p75": 115964.5,
+            "iqr": 8029.5,
+            "mean": 110911
+          },
+          "cache_write_tokens": {
+            "median": 30036,
+            "p25": 29086,
+            "p75": 30488.5,
+            "iqr": 1402.5,
+            "mean": 29704.333333333332
+          },
+          "total_input_tokens": {
+            "median": 145114,
+            "p25": 137033,
+            "p75": 146465,
+            "iqr": 9432,
+            "mean": 140627.33333333334
+          },
+          "thinking_blocks": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 4.5,
+            "iqr": 1,
+            "mean": 4
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 39.013,
+            "p25": 37.2915,
+            "p75": 39.828,
+            "iqr": 2.5365000000000038,
+            "mean": 38.40866666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.835,
+            "p75": 2,
+            "iqr": 0.16500000000000004,
+            "mean": 1.89
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5829042,
+        "cost_per_success_usd": 0.19430139999999999,
+        "time_per_success_s": 38.66233333333333,
+        "tool_calls_by_tool": {
+          "navigate": 17,
+          "tabs_close_mcp": 3,
+          "batch": 5
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 40.235,
+            "p25": 35.2975,
+            "p75": 42.813500000000005,
+            "iqr": 7.516000000000005,
+            "mean": 38.66233333333333
+          },
+          "first_tool_s": {
+            "median": 1.302,
+            "p25": 1.272,
+            "p75": 1.3745,
+            "iqr": 0.10250000000000004,
+            "mean": 1.3303333333333334
+          },
+          "api_s": {
+            "median": 30.241,
+            "p25": 27.631999999999998,
+            "p75": 32.1665,
+            "iqr": 4.534500000000001,
+            "mean": 29.78533333333333
+          },
+          "cost_usd": {
+            "median": 0.1877168,
+            "p25": 0.1808145,
+            "p75": 0.204496,
+            "iqr": 0.023681500000000022,
+            "mean": 0.19430139999999999
+          },
+          "tool_calls": {
+            "median": 9,
+            "p25": 7,
+            "p75": 10,
+            "iqr": 3,
+            "mean": 8.333333333333334
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 2,
+            "p25": 1,
+            "p75": 2.5,
+            "iqr": 1.5,
+            "mean": 1.6666666666666667
+          },
+          "turns": {
+            "median": 10,
+            "p25": 8,
+            "p75": 11,
+            "iqr": 3,
+            "mean": 9.333333333333334
+          },
+          "output_tokens": {
+            "median": 4937,
+            "p25": 4614.5,
+            "p75": 5150.5,
+            "iqr": 536,
+            "mean": 4864.333333333333
+          },
+          "input_tokens": {
+            "median": 12,
+            "p25": 11,
+            "p75": 16,
+            "iqr": 5,
+            "mean": 14
+          },
+          "cache_read_tokens": {
+            "median": 116588,
+            "p25": 106715,
+            "p75": 175210,
+            "iqr": 68495,
+            "mean": 149087.33333333334
+          },
+          "cache_write_tokens": {
+            "median": 31666,
+            "p25": 30994,
+            "p75": 33859.5,
+            "iqr": 2865.5,
+            "mean": 32680.333333333332
+          },
+          "total_input_tokens": {
+            "median": 148266,
+            "p25": 137720,
+            "p75": 209085.5,
+            "iqr": 71365.5,
+            "mean": 181781.66666666666
+          },
+          "thinking_blocks": {
+            "median": 4,
+            "p25": 4,
+            "p75": 4.5,
+            "iqr": 0.5,
+            "mean": 4.333333333333333
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 40.837,
+            "p25": 39.7715,
+            "p75": 44.07,
+            "iqr": 4.298499999999997,
+            "mean": 42.282000000000004
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.875,
+            "p75": 2,
+            "iqr": 0.125,
+            "mean": 1.9166666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/low": {
+        "n": 3,
+        "pass_rate": 0.6666666666666666,
+        "mean_score": 0.9333333333333332,
+        "timeouts": 0,
+        "total_cost_usd": 0.8003462,
+        "cost_per_success_usd": 0.4001731,
+        "time_per_success_s": 31.643500000000003,
+        "tool_calls_by_tool": {
+          "navigate": 4,
+          "get_page_text": 3,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 21.105,
+            "p25": 20.925,
+            "p75": 21.271,
+            "iqr": 0.3460000000000001,
+            "mean": 21.09566666666667
+          },
+          "first_tool_s": {
+            "median": 2.633,
+            "p25": 2.15,
+            "p75": 2.669,
+            "iqr": 0.5190000000000001,
+            "mean": 2.335
+          },
+          "api_s": {
+            "median": 18.369,
+            "p25": 18.316000000000003,
+            "p75": 18.6125,
+            "iqr": 0.2964999999999982,
+            "mean": 18.496
+          },
+          "cost_usd": {
+            "median": 0.2672578,
+            "p25": 0.2655716,
+            "p75": 0.2682304,
+            "iqr": 0.002658799999999961,
+            "mean": 0.26678206666666665
+          },
+          "tool_calls": {
+            "median": 3,
+            "p25": 3,
+            "p75": 3.5,
+            "iqr": 0.5,
+            "mean": 3.3333333333333335
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 4,
+            "p25": 4,
+            "p75": 4.5,
+            "iqr": 0.5,
+            "mean": 4.333333333333333
+          },
+          "output_tokens": {
+            "median": 2190,
+            "p25": 2127,
+            "p75": 2235.5,
+            "iqr": 108.5,
+            "mean": 2178.3333333333335
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 7,
+            "p75": 8,
+            "iqr": 1,
+            "mean": 7.333333333333333
+          },
+          "cache_read_tokens": {
+            "median": 61275,
+            "p25": 45842,
+            "p75": 61351,
+            "iqr": 15509,
+            "mean": 51037
+          },
+          "cache_write_tokens": {
+            "median": 26412,
+            "p25": 26349,
+            "p75": 26790.5,
+            "iqr": 441.5,
+            "mean": 26622.333333333332
+          },
+          "total_input_tokens": {
+            "median": 87695,
+            "p25": 72639.5,
+            "p75": 87708,
+            "iqr": 15068.5,
+            "mean": 77666.66666666667
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 35.262,
+            "p25": 35.2605,
+            "p75": 37.2175,
+            "iqr": 1.9570000000000007,
+            "mean": 36.56466666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": true
+      },
+      "claude-opus-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.8510224000000001,
+        "cost_per_success_usd": 0.28367413333333336,
+        "time_per_success_s": 23.258,
+        "tool_calls_by_tool": {
+          "navigate": 13,
+          "get_page_text": 2,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 23,
+            "p25": 22.6035,
+            "p75": 23.7835,
+            "iqr": 1.1799999999999997,
+            "mean": 23.258
+          },
+          "first_tool_s": {
+            "median": 2.646,
+            "p25": 2.5045,
+            "p75": 2.7824999999999998,
+            "iqr": 0.2779999999999996,
+            "mean": 2.642666666666667
+          },
+          "api_s": {
+            "median": 19.949,
+            "p25": 19.242,
+            "p75": 20.444000000000003,
+            "iqr": 1.2020000000000017,
+            "mean": 19.807666666666666
+          },
+          "cost_usd": {
+            "median": 0.2812886,
+            "p25": 0.2801241,
+            "p75": 0.2860314,
+            "iqr": 0.005907300000000004,
+            "mean": 0.28367413333333336
+          },
+          "tool_calls": {
+            "median": 5,
+            "p25": 5,
+            "p75": 6.5,
+            "iqr": 1.5,
+            "mean": 6
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 6,
+            "p25": 6,
+            "p75": 7.5,
+            "iqr": 1.5,
+            "mean": 7
+          },
+          "output_tokens": {
+            "median": 2435,
+            "p25": 2313,
+            "p75": 2505.5,
+            "iqr": 192.5,
+            "mean": 2400.6666666666665
+          },
+          "input_tokens": {
+            "median": 6,
+            "p25": 6,
+            "p75": 7,
+            "iqr": 1,
+            "mean": 6.666666666666667
+          },
+          "cache_read_tokens": {
+            "median": 48563,
+            "p25": 39490.5,
+            "p75": 56467,
+            "iqr": 16976.5,
+            "mean": 47784
+          },
+          "cache_write_tokens": {
+            "median": 28019,
+            "p25": 27761.5,
+            "p75": 28637.5,
+            "iqr": 876,
+            "mean": 28259.666666666668
+          },
+          "total_input_tokens": {
+            "median": 76073,
+            "p25": 67258,
+            "p75": 84854,
+            "iqr": 17596,
+            "mean": 76050.33333333333
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 40.515,
+            "p25": 39.0115,
+            "p75": 40.558,
+            "iqr": 1.5465000000000018,
+            "mean": 39.541333333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": true
+      },
+      "claude-opus-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.8881918,
+        "cost_per_success_usd": 0.2960639333333333,
+        "time_per_success_s": 27.63933333333333,
+        "tool_calls_by_tool": {
+          "navigate": 13,
+          "tabs_close_mcp": 2,
+          "batch": 1,
+          "get_page_text": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 26.053,
+            "p25": 25.8795,
+            "p75": 28.606,
+            "iqr": 2.7265000000000015,
+            "mean": 27.63933333333333
+          },
+          "first_tool_s": {
+            "median": 2.762,
+            "p25": 2.6550000000000002,
+            "p75": 2.792,
+            "iqr": 0.13699999999999957,
+            "mean": 2.7106666666666666
+          },
+          "api_s": {
+            "median": 23.597,
+            "p25": 22.700499999999998,
+            "p75": 24.94,
+            "iqr": 2.239500000000003,
+            "mean": 23.894666666666666
+          },
+          "cost_usd": {
+            "median": 0.292841,
+            "p25": 0.2895,
+            "p75": 0.3010164,
+            "iqr": 0.011516400000000038,
+            "mean": 0.2960639333333333
+          },
+          "tool_calls": {
+            "median": 5,
+            "p25": 4,
+            "p75": 7,
+            "iqr": 3,
+            "mean": 5.666666666666667
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "turns": {
+            "median": 6,
+            "p25": 5,
+            "p75": 8,
+            "iqr": 3,
+            "mean": 6.666666666666667
+          },
+          "output_tokens": {
+            "median": 2873,
+            "p25": 2807,
+            "p75": 3071.5,
+            "iqr": 264.5,
+            "mean": 2961.3333333333335
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 7,
+            "p75": 8,
+            "iqr": 1,
+            "mean": 7.333333333333333
+          },
+          "cache_read_tokens": {
+            "median": 61415,
+            "p25": 47780,
+            "p75": 62227,
+            "iqr": 14447,
+            "mean": 52866.333333333336
+          },
+          "cache_write_tokens": {
+            "median": 28894,
+            "p25": 27971,
+            "p75": 28895,
+            "iqr": 924,
+            "mean": 28279.333333333332
+          },
+          "total_input_tokens": {
+            "median": 88471,
+            "p25": 75759,
+            "p75": 90206,
+            "iqr": 14447,
+            "mean": 81153
+          },
+          "thinking_blocks": {
+            "median": 3,
+            "p25": 2.5,
+            "p75": 3,
+            "iqr": 0.5,
+            "mean": 2.6666666666666665
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 38.925,
+            "p25": 37.0935,
+            "p75": 40.473,
+            "iqr": 3.3795,
+            "mean": 38.736
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.75,
+            "p75": 2,
+            "iqr": 0.25,
+            "mean": 1.8333333333333333
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      }
+    },
+    "sudoku-no-js": {
+      "claude-sonnet-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.410056,
+        "cost_per_success_usd": 0.13668533333333333,
+        "time_per_success_s": 43.85933333333333,
+        "tool_calls_by_tool": {
+          "batch": 4,
+          "form_input": 2,
+          "computer": 2
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 48.321,
+            "p25": 39.938,
+            "p75": 50.0115,
+            "iqr": 10.073499999999996,
+            "mean": 43.85933333333333
+          },
+          "first_tool_s": {
+            "median": 1.95,
+            "p25": 1.9064999999999999,
+            "p75": 1.9779999999999998,
+            "iqr": 0.0714999999999999,
+            "mean": 1.9396666666666664
+          },
+          "api_s": {
+            "median": 46.19,
+            "p25": 37.8635,
+            "p75": 47.9535,
+            "iqr": 10.089999999999996,
+            "mean": 41.81466666666666
+          },
+          "cost_usd": {
+            "median": 0.14283859999999998,
+            "p25": 0.1285316,
+            "p75": 0.14791569999999998,
+            "iqr": 0.019384099999999987,
+            "mean": 0.13668533333333333
+          },
+          "tool_calls": {
+            "median": 3,
+            "p25": 2.5,
+            "p75": 3,
+            "iqr": 0.5,
+            "mean": 2.6666666666666665
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1,
+            "iqr": 0.5,
+            "mean": 0.6666666666666666
+          },
+          "screenshot_actions": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "batch_calls": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1.5,
+            "iqr": 0.5,
+            "mean": 1.3333333333333333
+          },
+          "turns": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 4,
+            "iqr": 0.5,
+            "mean": 3.6666666666666665
+          },
+          "output_tokens": {
+            "median": 6922,
+            "p25": 5867.5,
+            "p75": 7297.5,
+            "iqr": 1430,
+            "mean": 6469.333333333333
+          },
+          "input_tokens": {
+            "median": 6,
+            "p25": 6,
+            "p75": 6,
+            "iqr": 0,
+            "mean": 6
+          },
+          "cache_read_tokens": {
+            "median": 30826,
+            "p25": 30826,
+            "p75": 30827,
+            "iqr": 1,
+            "mean": 30826.666666666668
+          },
+          "cache_write_tokens": {
+            "median": 17631,
+            "p25": 16690.5,
+            "p75": 17961.5,
+            "iqr": 1271,
+            "mean": 17224.333333333332
+          },
+          "total_input_tokens": {
+            "median": 48463,
+            "p25": 47522.5,
+            "p75": 48794.5,
+            "iqr": 1272,
+            "mean": 48057
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2,
+            "iqr": 0.5,
+            "mean": 1.6666666666666667
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 5.911,
+            "p25": 5.9075,
+            "p75": 5.927,
+            "iqr": 0.01949999999999985,
+            "mean": 5.919333333333333
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.75,
+            "p75": 2,
+            "iqr": 0.25,
+            "mean": 1.8333333333333333
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5683762,
+        "cost_per_success_usd": 0.18945873333333332,
+        "time_per_success_s": 65.847,
+        "tool_calls_by_tool": {
+          "navigate": 2,
+          "computer": 3,
+          "find": 1,
+          "read_page": 1,
+          "form_input": 2,
+          "batch": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 70.576,
+            "p25": 61.7175,
+            "p75": 72.341,
+            "iqr": 10.623499999999993,
+            "mean": 65.847
+          },
+          "first_tool_s": {
+            "median": 1.772,
+            "p25": 1.6684999999999999,
+            "p75": 1.9289999999999998,
+            "iqr": 0.26049999999999995,
+            "mean": 1.8076666666666668
+          },
+          "api_s": {
+            "median": 68.303,
+            "p25": 59.535,
+            "p75": 69.908,
+            "iqr": 10.373000000000005,
+            "mean": 63.52766666666667
+          },
+          "cost_usd": {
+            "median": 0.20712250000000001,
+            "p25": 0.17902035,
+            "p75": 0.208729,
+            "iqr": 0.029708650000000003,
+            "mean": 0.18945873333333332
+          },
+          "tool_calls": {
+            "median": 4,
+            "p25": 3,
+            "p75": 5,
+            "iqr": 2,
+            "mean": 4
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1.5,
+            "iqr": 1,
+            "mean": 1
+          },
+          "screenshot_actions": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "batch_calls": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1.5,
+            "iqr": 1,
+            "mean": 1
+          },
+          "turns": {
+            "median": 5,
+            "p25": 4,
+            "p75": 6,
+            "iqr": 2,
+            "mean": 5
+          },
+          "output_tokens": {
+            "median": 11187,
+            "p25": 9680.5,
+            "p75": 11213,
+            "iqr": 1532.5,
+            "mean": 10200
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 7,
+            "p75": 9,
+            "iqr": 2,
+            "mean": 8
+          },
+          "cache_read_tokens": {
+            "median": 42685,
+            "p25": 35893.5,
+            "p75": 53950,
+            "iqr": 18056.5,
+            "mean": 45667.333333333336
+          },
+          "cache_write_tokens": {
+            "median": 22742,
+            "p25": 19653,
+            "p75": 22796.5,
+            "iqr": 3143.5,
+            "mean": 20719
+          },
+          "total_input_tokens": {
+            "median": 65435,
+            "p25": 55553.5,
+            "p75": 76755.5,
+            "iqr": 21202,
+            "mean": 66394.33333333333
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2.5,
+            "iqr": 1,
+            "mean": 2
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 7.319,
+            "p25": 4.3955,
+            "p75": 7.3675,
+            "iqr": 2.9719999999999995,
+            "mean": 5.402333333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.8,
+            "p25": 1.8,
+            "p75": 1.9,
+            "iqr": 0.09999999999999987,
+            "mean": 1.8666666666666665
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5494345,
+        "cost_per_success_usd": 0.18314483333333334,
+        "time_per_success_s": 58.257666666666665,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "batch": 3,
+          "form_input": 3,
+          "computer": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 59.452,
+            "p25": 55.8665,
+            "p75": 61.245999999999995,
+            "iqr": 5.379499999999993,
+            "mean": 58.257666666666665
+          },
+          "first_tool_s": {
+            "median": 1.722,
+            "p25": 1.7215,
+            "p75": 1.758,
+            "iqr": 0.03649999999999998,
+            "mean": 1.7456666666666667
+          },
+          "api_s": {
+            "median": 57.02,
+            "p25": 53.543000000000006,
+            "p75": 58.618,
+            "iqr": 5.074999999999996,
+            "mean": 55.76733333333334
+          },
+          "cost_usd": {
+            "median": 0.1854478,
+            "p25": 0.17730864999999998,
+            "p75": 0.1901325,
+            "iqr": 0.012823850000000026,
+            "mean": 0.18314483333333334
+          },
+          "tool_calls": {
+            "median": 4,
+            "p25": 4,
+            "p75": 4,
+            "iqr": 0,
+            "mean": 4
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "screenshot_actions": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "batch_calls": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "turns": {
+            "median": 5,
+            "p25": 5,
+            "p75": 5,
+            "iqr": 0,
+            "mean": 5
+          },
+          "output_tokens": {
+            "median": 9650,
+            "p25": 9125,
+            "p75": 9997.5,
+            "iqr": 872.5,
+            "mean": 9531.666666666666
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 8,
+            "p75": 8,
+            "iqr": 0,
+            "mean": 8
+          },
+          "cache_read_tokens": {
+            "median": 42592,
+            "p25": 42423.5,
+            "p75": 42635,
+            "iqr": 211.5,
+            "mean": 42508.333333333336
+          },
+          "cache_write_tokens": {
+            "median": 21166,
+            "p25": 20449,
+            "p75": 21469.5,
+            "iqr": 1020.5,
+            "mean": 20890.333333333332
+          },
+          "total_input_tokens": {
+            "median": 63852,
+            "p25": 62923.5,
+            "p75": 64112.5,
+            "iqr": 1189,
+            "mean": 63406.666666666664
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 7.117,
+            "p25": 6.84,
+            "p75": 7.214,
+            "iqr": 0.37400000000000055,
+            "mean": 6.997
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.75,
+            "p25": 1.75,
+            "p75": 1.875,
+            "iqr": 0.125,
+            "mean": 1.8333333333333333
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.6293346,
+        "cost_per_success_usd": 0.2097782,
+        "time_per_success_s": 35.93066666666667,
+        "tool_calls_by_tool": {
+          "batch": 2,
+          "navigate": 2,
+          "computer": 4,
+          "read_page": 2,
+          "form_input": 2
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 36.954,
+            "p25": 35.385000000000005,
+            "p75": 36.988,
+            "iqr": 1.6029999999999944,
+            "mean": 35.93066666666667
+          },
+          "first_tool_s": {
+            "median": 2.631,
+            "p25": 2.5885,
+            "p75": 2.7074999999999996,
+            "iqr": 0.11899999999999977,
+            "mean": 2.653666666666666
+          },
+          "api_s": {
+            "median": 35.133,
+            "p25": 33.411500000000004,
+            "p75": 35.161,
+            "iqr": 1.7494999999999976,
+            "mean": 34.004
+          },
+          "cost_usd": {
+            "median": 0.20804879999999998,
+            "p25": 0.2017018,
+            "p75": 0.21698989999999999,
+            "iqr": 0.015288099999999999,
+            "mean": 0.2097782
+          },
+          "tool_calls": {
+            "median": 5,
+            "p25": 3.5,
+            "p75": 5,
+            "iqr": 1.5,
+            "mean": 4
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 1,
+            "p75": 2,
+            "iqr": 1,
+            "mean": 1.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 1,
+            "iqr": 1,
+            "mean": 0.6666666666666666
+          },
+          "turns": {
+            "median": 6,
+            "p25": 4.5,
+            "p75": 6,
+            "iqr": 1.5,
+            "mean": 5
+          },
+          "output_tokens": {
+            "median": 4086,
+            "p25": 3918,
+            "p75": 4164,
+            "iqr": 246,
+            "mean": 4026
+          },
+          "input_tokens": {
+            "median": 6,
+            "p25": 6,
+            "p75": 6,
+            "iqr": 0,
+            "mean": 6
+          },
+          "cache_read_tokens": {
+            "median": 30524,
+            "p25": 30329,
+            "p75": 31349.5,
+            "iqr": 1020.5,
+            "mean": 30944.333333333332
+          },
+          "cache_write_tokens": {
+            "median": 15025,
+            "p25": 14656.5,
+            "p75": 15927,
+            "iqr": 1270.5,
+            "mean": 15380.666666666666
+          },
+          "total_input_tokens": {
+            "median": 45555,
+            "p25": 44991.5,
+            "p75": 47282.5,
+            "iqr": 2291,
+            "mean": 46331
+          },
+          "thinking_blocks": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 6.654,
+            "p25": 6.265000000000001,
+            "p75": 9.743500000000001,
+            "iqr": 3.4785000000000004,
+            "mean": 8.454333333333333
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.835,
+            "p75": 2,
+            "iqr": 0.16500000000000004,
+            "mean": 1.89
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.6054912,
+        "cost_per_success_usd": 0.2018304,
+        "time_per_success_s": 34.50266666666667,
+        "tool_calls_by_tool": {
+          "navigate": 2,
+          "computer": 4,
+          "read_page": 2,
+          "form_input": 2,
+          "batch": 2
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 33.72,
+            "p25": 32.8035,
+            "p75": 35.810500000000005,
+            "iqr": 3.007000000000005,
+            "mean": 34.50266666666667
+          },
+          "first_tool_s": {
+            "median": 2.648,
+            "p25": 2.4945000000000004,
+            "p75": 2.7345,
+            "iqr": 0.23999999999999977,
+            "mean": 2.6033333333333335
+          },
+          "api_s": {
+            "median": 31.871,
+            "p25": 30.8285,
+            "p75": 34.024499999999996,
+            "iqr": 3.195999999999998,
+            "mean": 32.611666666666665
+          },
+          "cost_usd": {
+            "median": 0.2060088,
+            "p25": 0.1969918,
+            "p75": 0.2087582,
+            "iqr": 0.01176640000000001,
+            "mean": 0.2018304
+          },
+          "tool_calls": {
+            "median": 5,
+            "p25": 3.5,
+            "p75": 5,
+            "iqr": 1.5,
+            "mean": 4
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 1,
+            "p75": 2,
+            "iqr": 1,
+            "mean": 1.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 1,
+            "iqr": 1,
+            "mean": 0.6666666666666666
+          },
+          "turns": {
+            "median": 6,
+            "p25": 4.5,
+            "p75": 6,
+            "iqr": 1.5,
+            "mean": 5
+          },
+          "output_tokens": {
+            "median": 4012,
+            "p25": 3750.5,
+            "p75": 4114.5,
+            "iqr": 364,
+            "mean": 3906
+          },
+          "input_tokens": {
+            "median": 6,
+            "p25": 6,
+            "p75": 6,
+            "iqr": 0,
+            "mean": 6
+          },
+          "cache_read_tokens": {
+            "median": 30518,
+            "p25": 30326,
+            "p75": 30521,
+            "iqr": 195,
+            "mean": 30392
+          },
+          "cache_write_tokens": {
+            "median": 14955,
+            "p25": 14486.5,
+            "p75": 15042.5,
+            "iqr": 556,
+            "mean": 14701
+          },
+          "total_input_tokens": {
+            "median": 45485,
+            "p25": 44821.5,
+            "p75": 45569.5,
+            "iqr": 748,
+            "mean": 45099
+          },
+          "thinking_blocks": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 6.594,
+            "p25": 6.2385,
+            "p75": 6.6195,
+            "iqr": 0.3810000000000002,
+            "mean": 6.374
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.67,
+            "p25": 1.67,
+            "p75": 1.835,
+            "iqr": 0.16500000000000004,
+            "mean": 1.78
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": true
+      },
+      "claude-opus-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.6417084,
+        "cost_per_success_usd": 0.21390279999999998,
+        "time_per_success_s": 38.095666666666666,
+        "tool_calls_by_tool": {
+          "batch": 5,
+          "form_input": 1,
+          "computer": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 36.757,
+            "p25": 35.6325,
+            "p75": 39.8895,
+            "iqr": 4.256999999999998,
+            "mean": 38.095666666666666
+          },
+          "first_tool_s": {
+            "median": 2.797,
+            "p25": 2.734,
+            "p75": 2.8125,
+            "iqr": 0.07850000000000001,
+            "mean": 2.765333333333333
+          },
+          "api_s": {
+            "median": 34.678,
+            "p25": 33.5785,
+            "p75": 37.926,
+            "iqr": 4.347500000000004,
+            "mean": 36.11033333333334
+          },
+          "cost_usd": {
+            "median": 0.2095548,
+            "p25": 0.2065028,
+            "p75": 0.2191288,
+            "iqr": 0.012626000000000026,
+            "mean": 0.21390279999999998
+          },
+          "tool_calls": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2.5,
+            "iqr": 0.5,
+            "mean": 2.3333333333333335
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "batch_calls": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2,
+            "iqr": 0.5,
+            "mean": 1.6666666666666667
+          },
+          "turns": {
+            "median": 3,
+            "p25": 3,
+            "p75": 3.5,
+            "iqr": 0.5,
+            "mean": 3.3333333333333335
+          },
+          "output_tokens": {
+            "median": 4260,
+            "p25": 4149,
+            "p75": 4630.5,
+            "iqr": 481.5,
+            "mean": 4433
+          },
+          "input_tokens": {
+            "median": 6,
+            "p25": 6,
+            "p75": 6,
+            "iqr": 0,
+            "mean": 6
+          },
+          "cache_read_tokens": {
+            "median": 30134,
+            "p25": 30134,
+            "p75": 30134,
+            "iqr": 0,
+            "mean": 30134
+          },
+          "cache_write_tokens": {
+            "median": 14788,
+            "p25": 14684,
+            "p75": 15058.5,
+            "iqr": 374.5,
+            "mean": 14899
+          },
+          "total_input_tokens": {
+            "median": 44928,
+            "p25": 44824,
+            "p75": 45198.5,
+            "iqr": 374.5,
+            "mean": 45039
+          },
+          "thinking_blocks": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 5.883,
+            "p25": 5.867,
+            "p75": 5.883,
+            "iqr": 0.016000000000000014,
+            "mean": 5.872333333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.835,
+            "p75": 2,
+            "iqr": 0.16500000000000004,
+            "mean": 1.89
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      }
+    },
+    "tldraw-no-js": {
+      "claude-sonnet-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5447158999999999,
+        "cost_per_success_usd": 0.18157196666666664,
+        "time_per_success_s": 54.519666666666666,
+        "tool_calls_by_tool": {
+          "batch": 26,
+          "find": 2,
+          "navigate": 1,
+          "computer": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 50.289,
+            "p25": 49.141999999999996,
+            "p75": 57.782000000000004,
+            "iqr": 8.640000000000008,
+            "mean": 54.519666666666666
+          },
+          "first_tool_s": {
+            "median": 1.871,
+            "p25": 1.81,
+            "p75": 1.973,
+            "iqr": 0.16300000000000003,
+            "mean": 1.8983333333333334
+          },
+          "api_s": {
+            "median": 35.642,
+            "p25": 34.9725,
+            "p75": 40.227500000000006,
+            "iqr": 5.25500000000001,
+            "mean": 38.25266666666667
+          },
+          "cost_usd": {
+            "median": 0.16077160000000001,
+            "p25": 0.15618545,
+            "p75": 0.1965583,
+            "iqr": 0.04037284999999999,
+            "mean": 0.18157196666666664
+          },
+          "tool_calls": {
+            "median": 9,
+            "p25": 8.5,
+            "p75": 11,
+            "iqr": 2.5,
+            "mean": 10
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 7,
+            "p25": 7,
+            "p75": 10.5,
+            "iqr": 3.5,
+            "mean": 9.333333333333334
+          },
+          "batch_calls": {
+            "median": 7,
+            "p25": 6.5,
+            "p75": 10,
+            "iqr": 3.5,
+            "mean": 8.666666666666666
+          },
+          "turns": {
+            "median": 10,
+            "p25": 9.5,
+            "p75": 12,
+            "iqr": 2.5,
+            "mean": 11
+          },
+          "output_tokens": {
+            "median": 4908,
+            "p25": 4701,
+            "p75": 5398.5,
+            "iqr": 697.5,
+            "mean": 5097
+          },
+          "input_tokens": {
+            "median": 18,
+            "p25": 18,
+            "p75": 23,
+            "iqr": 5,
+            "mean": 21.333333333333332
+          },
+          "cache_read_tokens": {
+            "median": 153716,
+            "p25": 152454.5,
+            "p75": 247613,
+            "iqr": 95158.5,
+            "mean": 215473
+          },
+          "cache_write_tokens": {
+            "median": 24071,
+            "p25": 23473.5,
+            "p75": 29441.5,
+            "iqr": 5968,
+            "mean": 27253
+          },
+          "total_input_tokens": {
+            "median": 177805,
+            "p25": 175946,
+            "p75": 277077.5,
+            "iqr": 101131.5,
+            "mean": 242747.33333333334
+          },
+          "thinking_blocks": {
+            "median": 8,
+            "p25": 7.5,
+            "p75": 9.5,
+            "iqr": 2,
+            "mean": 8.666666666666666
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 8.011,
+            "p25": 7.8435,
+            "p75": 8.169,
+            "iqr": 0.3255000000000008,
+            "mean": 8.004666666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.6,
+            "p25": 1.55,
+            "p75": 1.8,
+            "iqr": 0.25,
+            "mean": 1.7
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": true
+      },
+      "claude-sonnet-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.6790185,
+        "cost_per_success_usd": 0.2263395,
+        "time_per_success_s": 72.716,
+        "tool_calls_by_tool": {
+          "batch": 35,
+          "find": 1,
+          "computer": 2
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 67.743,
+            "p25": 61.1195,
+            "p75": 81.826,
+            "iqr": 20.70649999999999,
+            "mean": 72.716
+          },
+          "first_tool_s": {
+            "median": 1.754,
+            "p25": 1.732,
+            "p75": 1.811,
+            "iqr": 0.07899999999999996,
+            "mean": 1.7773333333333337
+          },
+          "api_s": {
+            "median": 51.44,
+            "p25": 47.486,
+            "p75": 54.888999999999996,
+            "iqr": 7.402999999999999,
+            "mean": 51.10333333333333
+          },
+          "cost_usd": {
+            "median": 0.213029,
+            "p25": 0.19774730000000001,
+            "p75": 0.24827644999999998,
+            "iqr": 0.05052914999999997,
+            "mean": 0.2263395
+          },
+          "tool_calls": {
+            "median": 11,
+            "p25": 11,
+            "p75": 13.5,
+            "iqr": 2.5,
+            "mean": 12.666666666666666
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 10,
+            "p25": 10,
+            "p75": 15,
+            "iqr": 5,
+            "mean": 13.333333333333334
+          },
+          "batch_calls": {
+            "median": 10,
+            "p25": 9.5,
+            "p75": 13,
+            "iqr": 3.5,
+            "mean": 11.666666666666666
+          },
+          "turns": {
+            "median": 12,
+            "p25": 12,
+            "p75": 14.5,
+            "iqr": 2.5,
+            "mean": 13.666666666666666
+          },
+          "output_tokens": {
+            "median": 7132,
+            "p25": 6735,
+            "p75": 7256.5,
+            "iqr": 521.5,
+            "mean": 6950.333333333333
+          },
+          "input_tokens": {
+            "median": 22,
+            "p25": 21,
+            "p75": 28,
+            "iqr": 7,
+            "mean": 25.333333333333332
+          },
+          "cache_read_tokens": {
+            "median": 217090,
+            "p25": 201073,
+            "p75": 336534.5,
+            "iqr": 135461.5,
+            "mean": 286041.6666666667
+          },
+          "cache_write_tokens": {
+            "median": 29989,
+            "p25": 27562,
+            "p75": 35500.5,
+            "iqr": 7938.5,
+            "mean": 32045.333333333332
+          },
+          "total_input_tokens": {
+            "median": 247101,
+            "p25": 228656,
+            "p75": 372063,
+            "iqr": 143407,
+            "mean": 318112.3333333333
+          },
+          "thinking_blocks": {
+            "median": 10,
+            "p25": 8,
+            "p75": 11.5,
+            "iqr": 3.5,
+            "mean": 9.666666666666666
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 1,
+            "iqr": 1,
+            "mean": 0.6666666666666666
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "tool_result_kchars": {
+            "median": 9.923,
+            "p25": 9.3,
+            "p75": 10.982,
+            "iqr": 1.6819999999999986,
+            "mean": 10.213666666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.86,
+            "p25": 1.6800000000000002,
+            "p75": 1.9300000000000002,
+            "iqr": 0.25,
+            "mean": 1.7866666666666668
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.6641491,
+        "cost_per_success_usd": 0.22138303333333334,
+        "time_per_success_s": 70.32133333333333,
+        "tool_calls_by_tool": {
+          "batch": 32,
+          "find": 2,
+          "computer": 3,
+          "navigate": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 74.824,
+            "p25": 67.126,
+            "p75": 75.768,
+            "iqr": 8.641999999999996,
+            "mean": 70.32133333333333
+          },
+          "first_tool_s": {
+            "median": 1.916,
+            "p25": 1.7685,
+            "p75": 2.001,
+            "iqr": 0.23249999999999993,
+            "mean": 1.8743333333333332
+          },
+          "api_s": {
+            "median": 56.024,
+            "p25": 49.503,
+            "p75": 58.4125,
+            "iqr": 8.909500000000001,
+            "mean": 53.269000000000005
+          },
+          "cost_usd": {
+            "median": 0.2380404,
+            "p25": 0.2100989,
+            "p75": 0.24099585,
+            "iqr": 0.030896950000000006,
+            "mean": 0.22138303333333334
+          },
+          "tool_calls": {
+            "median": 13,
+            "p25": 12,
+            "p75": 13.5,
+            "iqr": 1.5,
+            "mean": 12.666666666666666
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1.5,
+            "iqr": 1,
+            "mean": 1
+          },
+          "screenshot_actions": {
+            "median": 12,
+            "p25": 10,
+            "p75": 13,
+            "iqr": 3,
+            "mean": 11.333333333333334
+          },
+          "batch_calls": {
+            "median": 11,
+            "p25": 9.5,
+            "p75": 12,
+            "iqr": 2.5,
+            "mean": 10.666666666666666
+          },
+          "turns": {
+            "median": 14,
+            "p25": 13,
+            "p75": 14.5,
+            "iqr": 1.5,
+            "mean": 13.666666666666666
+          },
+          "output_tokens": {
+            "median": 7501,
+            "p25": 6813,
+            "p75": 7904.5,
+            "iqr": 1091.5,
+            "mean": 7311.333333333333
+          },
+          "input_tokens": {
+            "median": 28,
+            "p25": 24,
+            "p75": 29,
+            "iqr": 5,
+            "mean": 26
+          },
+          "cache_read_tokens": {
+            "median": 312953,
+            "p25": 242393.5,
+            "p75": 322148.5,
+            "iqr": 79755,
+            "mean": 272043.6666666667
+          },
+          "cache_write_tokens": {
+            "median": 32380,
+            "p25": 29150.5,
+            "p75": 32419.5,
+            "iqr": 3269,
+            "mean": 30253.333333333332
+          },
+          "total_input_tokens": {
+            "median": 345361,
+            "p25": 271568,
+            "p75": 354597,
+            "iqr": 83029,
+            "mean": 302323
+          },
+          "thinking_blocks": {
+            "median": 11,
+            "p25": 9.5,
+            "p75": 12,
+            "iqr": 2.5,
+            "mean": 10.666666666666666
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 10.495,
+            "p25": 9.161999999999999,
+            "p75": 11.314,
+            "iqr": 2.152000000000001,
+            "mean": 10.152333333333333
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.875,
+            "p75": 2,
+            "iqr": 0.125,
+            "mean": 1.9166666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 1.003928,
+        "cost_per_success_usd": 0.33464266666666664,
+        "time_per_success_s": 52.577666666666666,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "computer": 3,
+          "batch": 24
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 53.29,
+            "p25": 50.969,
+            "p75": 54.542500000000004,
+            "iqr": 3.573500000000003,
+            "mean": 52.577666666666666
+          },
+          "first_tool_s": {
+            "median": 2.043,
+            "p25": 2.034,
+            "p75": 2.075,
+            "iqr": 0.04100000000000037,
+            "mean": 2.058333333333333
+          },
+          "api_s": {
+            "median": 38.382,
+            "p25": 37.732,
+            "p75": 38.7285,
+            "iqr": 0.9964999999999975,
+            "mean": 38.17966666666667
+          },
+          "cost_usd": {
+            "median": 0.3436434,
+            "p25": 0.32789520000000005,
+            "p75": 0.3458905,
+            "iqr": 0.017995299999999936,
+            "mean": 0.33464266666666664
+          },
+          "tool_calls": {
+            "median": 10,
+            "p25": 9.5,
+            "p75": 10.5,
+            "iqr": 1,
+            "mean": 10
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "screenshot_actions": {
+            "median": 10,
+            "p25": 9,
+            "p75": 10,
+            "iqr": 1,
+            "mean": 9.333333333333334
+          },
+          "batch_calls": {
+            "median": 8,
+            "p25": 7.5,
+            "p75": 8.5,
+            "iqr": 1,
+            "mean": 8
+          },
+          "turns": {
+            "median": 11,
+            "p25": 10.5,
+            "p75": 11.5,
+            "iqr": 1,
+            "mean": 11
+          },
+          "output_tokens": {
+            "median": 4136,
+            "p25": 4024,
+            "p75": 4265.5,
+            "iqr": 241.5,
+            "mean": 4147.666666666667
+          },
+          "input_tokens": {
+            "median": 16,
+            "p25": 16,
+            "p75": 17,
+            "iqr": 1,
+            "mean": 16.666666666666668
+          },
+          "cache_read_tokens": {
+            "median": 154957,
+            "p25": 152722.5,
+            "p75": 159566,
+            "iqr": 6843.5,
+            "mean": 156540
+          },
+          "cache_write_tokens": {
+            "median": 28086,
+            "p25": 26605.5,
+            "p75": 28746.5,
+            "iqr": 2141,
+            "mean": 27539.333333333332
+          },
+          "total_input_tokens": {
+            "median": 183059,
+            "p25": 181485,
+            "p75": 186188.5,
+            "iqr": 4703.5,
+            "mean": 184096
+          },
+          "thinking_blocks": {
+            "median": 7,
+            "p25": 7,
+            "p75": 7,
+            "iqr": 0,
+            "mean": 7
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 8.291,
+            "p25": 7.800000000000001,
+            "p75": 8.491,
+            "iqr": 0.690999999999999,
+            "mean": 8.097000000000001
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.875,
+            "p75": 2,
+            "iqr": 0.125,
+            "mean": 1.9166666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.9369254,
+        "cost_per_success_usd": 0.3123084666666667,
+        "time_per_success_s": 54.15,
+        "tool_calls_by_tool": {
+          "navigate": 2,
+          "computer": 2,
+          "batch": 20,
+          "find": 1,
+          "read_page": 2
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 55.499,
+            "p25": 51.5615,
+            "p75": 57.413,
+            "iqr": 5.851499999999994,
+            "mean": 54.15
+          },
+          "first_tool_s": {
+            "median": 2.024,
+            "p25": 2.009,
+            "p75": 2.128,
+            "iqr": 0.11900000000000022,
+            "mean": 2.0833333333333335
+          },
+          "api_s": {
+            "median": 39.349,
+            "p25": 36.287499999999994,
+            "p75": 39.656,
+            "iqr": 3.3685000000000045,
+            "mean": 37.51266666666666
+          },
+          "cost_usd": {
+            "median": 0.3170594,
+            "p25": 0.2994367,
+            "p75": 0.3275557,
+            "iqr": 0.028119000000000005,
+            "mean": 0.3123084666666667
+          },
+          "tool_calls": {
+            "median": 9,
+            "p25": 9,
+            "p75": 9,
+            "iqr": 0,
+            "mean": 9
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1,
+            "iqr": 0.5,
+            "mean": 0.6666666666666666
+          },
+          "screenshot_actions": {
+            "median": 8,
+            "p25": 7.5,
+            "p75": 9,
+            "iqr": 1.5,
+            "mean": 8.333333333333334
+          },
+          "batch_calls": {
+            "median": 7,
+            "p25": 6.5,
+            "p75": 7,
+            "iqr": 0.5,
+            "mean": 6.666666666666667
+          },
+          "turns": {
+            "median": 10,
+            "p25": 10,
+            "p75": 10,
+            "iqr": 0,
+            "mean": 10
+          },
+          "output_tokens": {
+            "median": 4404,
+            "p25": 4034,
+            "p75": 4470.5,
+            "iqr": 436.5,
+            "mean": 4201.666666666667
+          },
+          "input_tokens": {
+            "median": 14,
+            "p25": 14,
+            "p75": 14,
+            "iqr": 0,
+            "mean": 14
+          },
+          "cache_read_tokens": {
+            "median": 122340,
+            "p25": 117505,
+            "p75": 122808.5,
+            "iqr": 5303.5,
+            "mean": 119429
+          },
+          "cache_write_tokens": {
+            "median": 25201,
+            "p25": 24222,
+            "p75": 26691,
+            "iqr": 2469,
+            "mean": 25541.666666666668
+          },
+          "total_input_tokens": {
+            "median": 148492,
+            "p25": 142209.5,
+            "p75": 149513.5,
+            "iqr": 7304,
+            "mean": 144984.66666666666
+          },
+          "thinking_blocks": {
+            "median": 5,
+            "p25": 5,
+            "p75": 5.5,
+            "iqr": 0.5,
+            "mean": 5.333333333333333
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 10.282,
+            "p25": 8.5525,
+            "p75": 12.602,
+            "iqr": 4.0495,
+            "mean": 10.675666666666666
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.875,
+            "p75": 2,
+            "iqr": 0.125,
+            "mean": 1.9166666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 1.1474294,
+        "cost_per_success_usd": 0.3824764666666667,
+        "time_per_success_s": 66.59633333333333,
+        "tool_calls_by_tool": {
+          "navigate": 2,
+          "computer": 3,
+          "batch": 25,
+          "read_page": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 71.581,
+            "p25": 62.976,
+            "p75": 72.709,
+            "iqr": 9.733000000000004,
+            "mean": 66.59633333333333
+          },
+          "first_tool_s": {
+            "median": 2.248,
+            "p25": 2.1555,
+            "p75": 2.293,
+            "iqr": 0.13750000000000018,
+            "mean": 2.2163333333333335
+          },
+          "api_s": {
+            "median": 44.405,
+            "p25": 43.9165,
+            "p75": 48.9185,
+            "iqr": 5.0020000000000024,
+            "mean": 47.08833333333333
+          },
+          "cost_usd": {
+            "median": 0.3874242,
+            "p25": 0.3638657,
+            "p75": 0.40356109999999995,
+            "iqr": 0.039695399999999936,
+            "mean": 0.3824764666666667
+          },
+          "tool_calls": {
+            "median": 11,
+            "p25": 10,
+            "p75": 11,
+            "iqr": 1,
+            "mean": 10.333333333333334
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "screenshot_actions": {
+            "median": 10,
+            "p25": 9,
+            "p75": 10.5,
+            "iqr": 1.5,
+            "mean": 9.666666666666666
+          },
+          "batch_calls": {
+            "median": 9,
+            "p25": 8,
+            "p75": 9,
+            "iqr": 1,
+            "mean": 8.333333333333334
+          },
+          "turns": {
+            "median": 12,
+            "p25": 11,
+            "p75": 12,
+            "iqr": 1,
+            "mean": 11.333333333333334
+          },
+          "output_tokens": {
+            "median": 4798,
+            "p25": 4787,
+            "p75": 5292.5,
+            "iqr": 505.5,
+            "mean": 5120.333333333333
+          },
+          "input_tokens": {
+            "median": 20,
+            "p25": 18,
+            "p75": 20,
+            "iqr": 2,
+            "mean": 18.666666666666668
+          },
+          "cache_read_tokens": {
+            "median": 193601,
+            "p25": 170008.5,
+            "p75": 206595.5,
+            "iqr": 36587,
+            "mean": 186535.66666666666
+          },
+          "cache_write_tokens": {
+            "median": 31638,
+            "p25": 29256.5,
+            "p75": 32066.5,
+            "iqr": 2810,
+            "mean": 30336
+          },
+          "total_input_tokens": {
+            "median": 225259,
+            "p25": 199283,
+            "p75": 238682,
+            "iqr": 39399,
+            "mean": 216890.33333333334
+          },
+          "thinking_blocks": {
+            "median": 6,
+            "p25": 6,
+            "p75": 7,
+            "iqr": 1,
+            "mean": 6.666666666666667
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 10.811,
+            "p25": 9.975,
+            "p75": 12.859,
+            "iqr": 2.8840000000000003,
+            "mean": 11.619
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.875,
+            "p75": 2,
+            "iqr": 0.125,
+            "mean": 1.9166666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      }
+    },
+    "uitp-no-js": {
+      "claude-sonnet-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.7888932999999999,
+        "cost_per_success_usd": 0.2629644333333333,
+        "time_per_success_s": 78.33366666666667,
+        "tool_calls_by_tool": {
+          "navigate": 4,
+          "find": 4,
+          "batch": 63,
+          "computer": 7,
+          "read_page": 1,
+          "tabs_create_mcp": 2,
+          "get_page_text": 1,
+          "form_input": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 81.618,
+            "p25": 70.881,
+            "p75": 87.4285,
+            "iqr": 16.5475,
+            "mean": 78.33366666666667
+          },
+          "first_tool_s": {
+            "median": 1.454,
+            "p25": 1.4395,
+            "p75": 1.5375,
+            "iqr": 0.09800000000000009,
+            "mean": 1.5
+          },
+          "api_s": {
+            "median": 51.923,
+            "p25": 49.968500000000006,
+            "p75": 57.468500000000006,
+            "iqr": 7.5,
+            "mean": 54.31700000000001
+          },
+          "cost_usd": {
+            "median": 0.24183519999999997,
+            "p25": 0.23976915,
+            "p75": 0.2755951,
+            "iqr": 0.035825949999999995,
+            "mean": 0.2629644333333333
+          },
+          "tool_calls": {
+            "median": 26,
+            "p25": 26,
+            "p75": 28.5,
+            "iqr": 2.5,
+            "mean": 27.666666666666668
+          },
+          "screenshots": {
+            "median": 3,
+            "p25": 1.5,
+            "p75": 3.5,
+            "iqr": 2,
+            "mean": 2.3333333333333335
+          },
+          "screenshot_actions": {
+            "median": 20,
+            "p25": 18.5,
+            "p75": 22.5,
+            "iqr": 4,
+            "mean": 20.666666666666668
+          },
+          "batch_calls": {
+            "median": 22,
+            "p25": 20,
+            "p75": 22.5,
+            "iqr": 2.5,
+            "mean": 21
+          },
+          "turns": {
+            "median": 27,
+            "p25": 27,
+            "p75": 29.5,
+            "iqr": 2.5,
+            "mean": 28.666666666666668
+          },
+          "output_tokens": {
+            "median": 5677,
+            "p25": 5517,
+            "p75": 5988,
+            "iqr": 471,
+            "mean": 5777.666666666667
+          },
+          "input_tokens": {
+            "median": 54,
+            "p25": 52,
+            "p75": 58,
+            "iqr": 6,
+            "mean": 55.333333333333336
+          },
+          "cache_read_tokens": {
+            "median": 580131,
+            "p25": 562291.5,
+            "p75": 696590.5,
+            "iqr": 134299,
+            "mean": 645877.6666666666
+          },
+          "cache_write_tokens": {
+            "median": 33430,
+            "p25": 32066.5,
+            "p75": 37332,
+            "iqr": 5265.5,
+            "mean": 35122.333333333336
+          },
+          "total_input_tokens": {
+            "median": 610888,
+            "p25": 594410,
+            "p75": 732617,
+            "iqr": 138207,
+            "mean": 681055.3333333334
+          },
+          "thinking_blocks": {
+            "median": 9,
+            "p25": 8.5,
+            "p75": 10,
+            "iqr": 1.5,
+            "mean": 9.333333333333334
+          },
+          "tool_errors": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2,
+            "iqr": 0.5,
+            "mean": 1.6666666666666667
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1,
+            "iqr": 0.5,
+            "mean": 0.6666666666666666
+          },
+          "tool_result_kchars": {
+            "median": 23.283,
+            "p25": 22.2555,
+            "p75": 23.5295,
+            "iqr": 1.2739999999999974,
+            "mean": 22.762333333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.9300000000000002,
+            "p75": 2,
+            "iqr": 0.06999999999999984,
+            "mean": 1.9533333333333334
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.8050367,
+        "cost_per_success_usd": 0.2683455666666667,
+        "time_per_success_s": 74.54033333333332,
+        "tool_calls_by_tool": {
+          "navigate": 11,
+          "find": 8,
+          "tabs_create_mcp": 9,
+          "computer": 12,
+          "batch": 58,
+          "read_page": 2,
+          "form_input": 1,
+          "get_page_text": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 75.617,
+            "p25": 71.13550000000001,
+            "p75": 78.48349999999999,
+            "iqr": 7.347999999999985,
+            "mean": 74.54033333333332
+          },
+          "first_tool_s": {
+            "median": 1.615,
+            "p25": 1.5619999999999998,
+            "p75": 1.6225,
+            "iqr": 0.06050000000000022,
+            "mean": 1.5846666666666664
+          },
+          "api_s": {
+            "median": 54.012,
+            "p25": 52.34,
+            "p75": 58.5095,
+            "iqr": 6.169499999999999,
+            "mean": 55.89566666666667
+          },
+          "cost_usd": {
+            "median": 0.24828280000000003,
+            "p25": 0.23970020000000003,
+            "p75": 0.28695955,
+            "iqr": 0.04725934999999998,
+            "mean": 0.2683455666666667
+          },
+          "tool_calls": {
+            "median": 29,
+            "p25": 28,
+            "p75": 37.5,
+            "iqr": 9.5,
+            "mean": 34
+          },
+          "screenshots": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 5,
+            "iqr": 4.5,
+            "mean": 3.3333333333333335
+          },
+          "screenshot_actions": {
+            "median": 20,
+            "p25": 20,
+            "p75": 22,
+            "iqr": 2,
+            "mean": 21.333333333333332
+          },
+          "batch_calls": {
+            "median": 21,
+            "p25": 18,
+            "p75": 21.5,
+            "iqr": 3.5,
+            "mean": 19.333333333333332
+          },
+          "turns": {
+            "median": 30,
+            "p25": 29,
+            "p75": 38.5,
+            "iqr": 9.5,
+            "mean": 35
+          },
+          "output_tokens": {
+            "median": 6060,
+            "p25": 5806,
+            "p75": 6500.5,
+            "iqr": 694.5,
+            "mean": 6184.333333333333
+          },
+          "input_tokens": {
+            "median": 54,
+            "p25": 54,
+            "p75": 59,
+            "iqr": 5,
+            "mean": 57.333333333333336
+          },
+          "cache_read_tokens": {
+            "median": 600948,
+            "p25": 580342,
+            "p75": 717205.5,
+            "iqr": 136863.5,
+            "mean": 664715.6666666666
+          },
+          "cache_write_tokens": {
+            "median": 31870,
+            "p25": 30874.5,
+            "p75": 37529,
+            "iqr": 6654.5,
+            "mean": 34979
+          },
+          "total_input_tokens": {
+            "median": 632872,
+            "p25": 611270.5,
+            "p75": 754793.5,
+            "iqr": 143523,
+            "mean": 699752
+          },
+          "thinking_blocks": {
+            "median": 14,
+            "p25": 11.5,
+            "p75": 16,
+            "iqr": 4.5,
+            "mean": 13.666666666666666
+          },
+          "tool_errors": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1.5,
+            "iqr": 0.5,
+            "mean": 1.3333333333333333
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1.5,
+            "iqr": 0.5,
+            "mean": 1.3333333333333333
+          },
+          "tool_result_kchars": {
+            "median": 22.914,
+            "p25": 22.832,
+            "p75": 24.490000000000002,
+            "iqr": 1.6580000000000013,
+            "mean": 23.91
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 1.8,
+            "p25": 1.7349999999999999,
+            "p75": 1.815,
+            "iqr": 0.08000000000000007,
+            "mean": 1.7666666666666666
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.9407103,
+        "cost_per_success_usd": 0.3135701,
+        "time_per_success_s": 81.31233333333334,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "find": 3,
+          "batch": 71,
+          "computer": 7,
+          "tabs_create_mcp": 8,
+          "form_input": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 82.855,
+            "p25": 73.09100000000001,
+            "p75": 90.305,
+            "iqr": 17.214,
+            "mean": 81.31233333333334
+          },
+          "first_tool_s": {
+            "median": 1.606,
+            "p25": 1.5670000000000002,
+            "p75": 1.685,
+            "iqr": 0.11799999999999988,
+            "mean": 1.6326666666666665
+          },
+          "api_s": {
+            "median": 67.025,
+            "p25": 58.968,
+            "p75": 68.1335,
+            "iqr": 9.165499999999994,
+            "mean": 62.39266666666666
+          },
+          "cost_usd": {
+            "median": 0.3275414,
+            "p25": 0.30534195,
+            "p75": 0.3287839,
+            "iqr": 0.023441950000000045,
+            "mean": 0.3135701
+          },
+          "tool_calls": {
+            "median": 32,
+            "p25": 29,
+            "p75": 33.5,
+            "iqr": 4.5,
+            "mean": 31
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 3,
+            "iqr": 1.5,
+            "mean": 2.3333333333333335
+          },
+          "screenshot_actions": {
+            "median": 23,
+            "p25": 21.5,
+            "p75": 24.5,
+            "iqr": 3,
+            "mean": 23
+          },
+          "batch_calls": {
+            "median": 24,
+            "p25": 23,
+            "p75": 24.5,
+            "iqr": 1.5,
+            "mean": 23.666666666666668
+          },
+          "turns": {
+            "median": 33,
+            "p25": 30,
+            "p75": 34.5,
+            "iqr": 4.5,
+            "mean": 32
+          },
+          "output_tokens": {
+            "median": 6312,
+            "p25": 5900.5,
+            "p75": 6810,
+            "iqr": 909.5,
+            "mean": 6369.666666666667
+          },
+          "input_tokens": {
+            "median": 62,
+            "p25": 57,
+            "p75": 63,
+            "iqr": 6,
+            "mean": 59.333333333333336
+          },
+          "cache_read_tokens": {
+            "median": 829744,
+            "p25": 737074.5,
+            "p75": 837339,
+            "iqr": 100264.5,
+            "mean": 773027.6666666666
+          },
+          "cache_write_tokens": {
+            "median": 43461,
+            "p25": 42194,
+            "p75": 44206,
+            "iqr": 2012,
+            "mean": 43113
+          },
+          "total_input_tokens": {
+            "median": 873269,
+            "p25": 779326.5,
+            "p75": 881608,
+            "iqr": 102281.5,
+            "mean": 816200
+          },
+          "thinking_blocks": {
+            "median": 16,
+            "p25": 14.5,
+            "p75": 17.5,
+            "iqr": 3,
+            "mean": 16
+          },
+          "tool_errors": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1.5,
+            "iqr": 0.5,
+            "mean": 1.3333333333333333
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1,
+            "iqr": 0.5,
+            "mean": 0.6666666666666666
+          },
+          "tool_result_kchars": {
+            "median": 21.632,
+            "p25": 21.497,
+            "p75": 23.11,
+            "iqr": 1.6129999999999995,
+            "mean": 22.52733333333333
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 1.4503516,
+        "cost_per_success_usd": 0.4834505333333334,
+        "time_per_success_s": 56.57466666666667,
+        "tool_calls_by_tool": {
+          "tabs_context_mcp": 3,
+          "tabs_create_mcp": 14,
+          "batch": 45,
+          "computer": 12,
+          "form_input": 3,
+          "get_page_text": 6,
+          "navigate": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 56.368,
+            "p25": 51.9855,
+            "p75": 61.060500000000005,
+            "iqr": 9.075000000000003,
+            "mean": 56.57466666666667
+          },
+          "first_tool_s": {
+            "median": 2.058,
+            "p25": 2.04,
+            "p75": 2.0585,
+            "iqr": 0.01849999999999996,
+            "mean": 2.046333333333333
+          },
+          "api_s": {
+            "median": 45.461,
+            "p25": 43.813,
+            "p75": 50.391999999999996,
+            "iqr": 6.5789999999999935,
+            "mean": 47.64966666666666
+          },
+          "cost_usd": {
+            "median": 0.457015,
+            "p25": 0.4504488,
+            "p75": 0.5032345,
+            "iqr": 0.052785700000000046,
+            "mean": 0.4834505333333334
+          },
+          "tool_calls": {
+            "median": 25,
+            "p25": 24.5,
+            "p75": 30,
+            "iqr": 5.5,
+            "mean": 28
+          },
+          "screenshots": {
+            "median": 3,
+            "p25": 3,
+            "p75": 4.5,
+            "iqr": 1.5,
+            "mean": 4
+          },
+          "screenshot_actions": {
+            "median": 14,
+            "p25": 13,
+            "p75": 17.5,
+            "iqr": 4.5,
+            "mean": 15.666666666666666
+          },
+          "batch_calls": {
+            "median": 16,
+            "p25": 14,
+            "p75": 16.5,
+            "iqr": 2.5,
+            "mean": 15
+          },
+          "turns": {
+            "median": 26,
+            "p25": 25.5,
+            "p75": 31,
+            "iqr": 5.5,
+            "mean": 29
+          },
+          "output_tokens": {
+            "median": 5421,
+            "p25": 5141.5,
+            "p75": 5907.5,
+            "iqr": 766,
+            "mean": 5559
+          },
+          "input_tokens": {
+            "median": 18,
+            "p25": 16,
+            "p75": 18,
+            "iqr": 2,
+            "mean": 16.666666666666668
+          },
+          "cache_read_tokens": {
+            "median": 233735,
+            "p25": 201574,
+            "p75": 244262.5,
+            "iqr": 42688.5,
+            "mean": 219312.66666666666
+          },
+          "cache_write_tokens": {
+            "median": 39088,
+            "p25": 38405,
+            "p75": 42703,
+            "iqr": 4298,
+            "mean": 41042.666666666664
+          },
+          "total_input_tokens": {
+            "median": 271475,
+            "p25": 239995,
+            "p75": 286300.5,
+            "iqr": 46305.5,
+            "mean": 260372
+          },
+          "thinking_blocks": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 4.5,
+            "iqr": 1,
+            "mean": 4
+          },
+          "tool_errors": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2.5,
+            "iqr": 1,
+            "mean": 2
+          },
+          "repeated_calls": {
+            "median": 6,
+            "p25": 3,
+            "p75": 6,
+            "iqr": 3,
+            "mean": 4
+          },
+          "retries_after_error": {
+            "median": 1,
+            "p25": 0.5,
+            "p75": 1,
+            "iqr": 0.5,
+            "mean": 0.6666666666666666
+          },
+          "tool_result_kchars": {
+            "median": 30.644,
+            "p25": 30.049999999999997,
+            "p75": 31.767,
+            "iqr": 1.7170000000000023,
+            "mean": 30.996666666666666
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.9,
+            "p75": 2,
+            "iqr": 0.10000000000000009,
+            "mean": 1.9333333333333333
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": true
+      },
+      "claude-opus-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 1.5759458000000002,
+        "cost_per_success_usd": 0.5253152666666667,
+        "time_per_success_s": 57.30533333333333,
+        "tool_calls_by_tool": {
+          "tabs_context_mcp": 3,
+          "tabs_create_mcp": 14,
+          "batch": 50,
+          "computer": 4,
+          "get_page_text": 7,
+          "navigate": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 57.758,
+            "p25": 54.485,
+            "p75": 60.352000000000004,
+            "iqr": 5.867000000000004,
+            "mean": 57.30533333333333
+          },
+          "first_tool_s": {
+            "median": 2.045,
+            "p25": 1.922,
+            "p75": 2.0675,
+            "iqr": 0.14549999999999996,
+            "mean": 1.9779999999999998
+          },
+          "api_s": {
+            "median": 47.011,
+            "p25": 45.908,
+            "p75": 49.214,
+            "iqr": 3.3059999999999974,
+            "mean": 47.74433333333334
+          },
+          "cost_usd": {
+            "median": 0.5399957999999999,
+            "p25": 0.5171728999999999,
+            "p75": 0.5407979,
+            "iqr": 0.023625000000000118,
+            "mean": 0.5253152666666667
+          },
+          "tool_calls": {
+            "median": 27,
+            "p25": 25,
+            "p75": 28,
+            "iqr": 3,
+            "mean": 26.333333333333332
+          },
+          "screenshots": {
+            "median": 2,
+            "p25": 1,
+            "p75": 2,
+            "iqr": 1,
+            "mean": 1.3333333333333333
+          },
+          "screenshot_actions": {
+            "median": 18,
+            "p25": 15.5,
+            "p75": 18.5,
+            "iqr": 3,
+            "mean": 16.666666666666668
+          },
+          "batch_calls": {
+            "median": 17,
+            "p25": 15,
+            "p75": 18.5,
+            "iqr": 3.5,
+            "mean": 16.666666666666668
+          },
+          "turns": {
+            "median": 28,
+            "p25": 26,
+            "p75": 29,
+            "iqr": 3,
+            "mean": 27.333333333333332
+          },
+          "output_tokens": {
+            "median": 5698,
+            "p25": 5274.5,
+            "p75": 5834,
+            "iqr": 559.5,
+            "mean": 5506.333333333333
+          },
+          "input_tokens": {
+            "median": 18,
+            "p25": 18,
+            "p75": 19,
+            "iqr": 1,
+            "mean": 18.666666666666668
+          },
+          "cache_read_tokens": {
+            "median": 260179,
+            "p25": 256774.5,
+            "p75": 278849.5,
+            "iqr": 22075,
+            "mean": 270356.3333333333
+          },
+          "cache_write_tokens": {
+            "median": 45327,
+            "p25": 44325,
+            "p75": 46034,
+            "iqr": 1709,
+            "mean": 45130.333333333336
+          },
+          "total_input_tokens": {
+            "median": 306938,
+            "p25": 301824.5,
+            "p75": 324902.5,
+            "iqr": 23078,
+            "mean": 315505.3333333333
+          },
+          "thinking_blocks": {
+            "median": 3,
+            "p25": 2.5,
+            "p75": 3.5,
+            "iqr": 1,
+            "mean": 3
+          },
+          "tool_errors": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2,
+            "iqr": 0.5,
+            "mean": 1.6666666666666667
+          },
+          "repeated_calls": {
+            "median": 6,
+            "p25": 3.5,
+            "p75": 6,
+            "iqr": 2.5,
+            "mean": 4.333333333333333
+          },
+          "retries_after_error": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1.5,
+            "iqr": 0.5,
+            "mean": 1.3333333333333333
+          },
+          "tool_result_kchars": {
+            "median": 35.308,
+            "p25": 33.8185,
+            "p75": 37.3855,
+            "iqr": 3.567,
+            "mean": 35.699999999999996
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 1.6606549999999998,
+        "cost_per_success_usd": 0.5535516666666666,
+        "time_per_success_s": 59.07666666666666,
+        "tool_calls_by_tool": {
+          "tabs_context_mcp": 3,
+          "tabs_create_mcp": 7,
+          "batch": 48,
+          "computer": 9,
+          "get_page_text": 5,
+          "form_input": 6,
+          "navigate": 1,
+          "read_page": 8,
+          "find": 1
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 58.434,
+            "p25": 57.3485,
+            "p75": 60.4835,
+            "iqr": 3.134999999999998,
+            "mean": 59.07666666666666
+          },
+          "first_tool_s": {
+            "median": 2.147,
+            "p25": 2.0715,
+            "p75": 2.2439999999999998,
+            "iqr": 0.17249999999999988,
+            "mean": 2.1613333333333333
+          },
+          "api_s": {
+            "median": 50.405,
+            "p25": 49.942499999999995,
+            "p75": 50.569,
+            "iqr": 0.6265000000000072,
+            "mean": 50.205999999999996
+          },
+          "cost_usd": {
+            "median": 0.560541,
+            "p25": 0.5474387000000001,
+            "p75": 0.5631592999999999,
+            "iqr": 0.015720599999999862,
+            "mean": 0.5535516666666666
+          },
+          "tool_calls": {
+            "median": 30,
+            "p25": 25.5,
+            "p75": 33.5,
+            "iqr": 8,
+            "mean": 29.333333333333332
+          },
+          "screenshots": {
+            "median": 3,
+            "p25": 2,
+            "p75": 4,
+            "iqr": 2,
+            "mean": 3
+          },
+          "screenshot_actions": {
+            "median": 18,
+            "p25": 17,
+            "p75": 18.5,
+            "iqr": 1.5,
+            "mean": 17.666666666666668
+          },
+          "batch_calls": {
+            "median": 16,
+            "p25": 16,
+            "p75": 16,
+            "iqr": 0,
+            "mean": 16
+          },
+          "turns": {
+            "median": 31,
+            "p25": 26.5,
+            "p75": 34.5,
+            "iqr": 8,
+            "mean": 30.333333333333332
+          },
+          "output_tokens": {
+            "median": 5920,
+            "p25": 5914,
+            "p75": 5999.5,
+            "iqr": 85.5,
+            "mean": 5969
+          },
+          "input_tokens": {
+            "median": 20,
+            "p25": 20,
+            "p75": 20,
+            "iqr": 0,
+            "mean": 20
+          },
+          "cache_read_tokens": {
+            "median": 300948,
+            "p25": 283715,
+            "p75": 302386.5,
+            "iqr": 18671.5,
+            "mean": 290418.3333333333
+          },
+          "cache_write_tokens": {
+            "median": 47692,
+            "p25": 46506,
+            "p75": 47841.5,
+            "iqr": 1335.5,
+            "mean": 47001
+          },
+          "total_input_tokens": {
+            "median": 348959,
+            "p25": 330390.5,
+            "p75": 350248,
+            "iqr": 19857.5,
+            "mean": 337439.3333333333
+          },
+          "thinking_blocks": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 5,
+            "iqr": 0.5,
+            "mean": 4.666666666666667
+          },
+          "tool_errors": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 3,
+            "iqr": 3,
+            "mean": 2
+          },
+          "retries_after_error": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1.5,
+            "iqr": 0.5,
+            "mean": 1.3333333333333333
+          },
+          "tool_result_kchars": {
+            "median": 31.47,
+            "p25": 31.32,
+            "p75": 37.064,
+            "iqr": 5.744,
+            "mean": 35.099333333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.875,
+            "p75": 2,
+            "iqr": 0.125,
+            "mean": 1.9166666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      }
+    },
+    "wc-tiebreak": {
+      "claude-sonnet-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.3440268,
+        "cost_per_success_usd": 0.1146756,
+        "time_per_success_s": 16.083333333333332,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "javascript_tool": 6,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 15.626,
+            "p25": 15.2265,
+            "p75": 16.7115,
+            "iqr": 1.4850000000000012,
+            "mean": 16.083333333333332
+          },
+          "first_tool_s": {
+            "median": 1.351,
+            "p25": 1.3235000000000001,
+            "p75": 1.361,
+            "iqr": 0.03749999999999987,
+            "mean": 1.3393333333333335
+          },
+          "api_s": {
+            "median": 13.164,
+            "p25": 12.722,
+            "p75": 14.214500000000001,
+            "iqr": 1.4925000000000015,
+            "mean": 13.569666666666668
+          },
+          "cost_usd": {
+            "median": 0.11773990000000001,
+            "p25": 0.10481760000000001,
+            "p75": 0.12606575,
+            "iqr": 0.021248149999999993,
+            "mean": 0.1146756
+          },
+          "tool_calls": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 4.5,
+            "iqr": 1,
+            "mean": 4
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 5.5,
+            "iqr": 1,
+            "mean": 5
+          },
+          "output_tokens": {
+            "median": 1884,
+            "p25": 1848,
+            "p75": 2023.5,
+            "iqr": 175.5,
+            "mean": 1953
+          },
+          "input_tokens": {
+            "median": 10,
+            "p25": 9,
+            "p75": 10,
+            "iqr": 1,
+            "mean": 9.333333333333334
+          },
+          "cache_read_tokens": {
+            "median": 76859,
+            "p25": 64826,
+            "p75": 83987.5,
+            "iqr": 19161.5,
+            "mean": 73589.33333333333
+          },
+          "cache_write_tokens": {
+            "median": 22101,
+            "p25": 19610.5,
+            "p75": 24353,
+            "iqr": 4742.5,
+            "mean": 21942
+          },
+          "total_input_tokens": {
+            "median": 98970,
+            "p25": 84445.5,
+            "p75": 108350.5,
+            "iqr": 23905,
+            "mean": 95540.66666666667
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2.5,
+            "iqr": 1,
+            "mean": 2
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 37.468,
+            "p25": 28.471000000000004,
+            "p75": 41.6465,
+            "iqr": 13.1755,
+            "mean": 34.25566666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.25647010000000003,
+        "cost_per_success_usd": 0.08549003333333334,
+        "time_per_success_s": 17.058333333333334,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "javascript_tool": 7,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 16.279,
+            "p25": 15.953,
+            "p75": 17.774,
+            "iqr": 1.8210000000000015,
+            "mean": 17.058333333333334
+          },
+          "first_tool_s": {
+            "median": 1.321,
+            "p25": 1.29,
+            "p75": 1.455,
+            "iqr": 0.16500000000000004,
+            "mean": 1.3896666666666668
+          },
+          "api_s": {
+            "median": 13.987,
+            "p25": 13.619,
+            "p75": 15.197,
+            "iqr": 1.5779999999999994,
+            "mean": 14.548333333333332
+          },
+          "cost_usd": {
+            "median": 0.089838,
+            "p25": 0.08088555,
+            "p75": 0.0922685,
+            "iqr": 0.011382950000000003,
+            "mean": 0.08549003333333334
+          },
+          "tool_calls": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 5,
+            "iqr": 1.5,
+            "mean": 4.333333333333333
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 6,
+            "iqr": 1.5,
+            "mean": 5.333333333333333
+          },
+          "output_tokens": {
+            "median": 2015,
+            "p25": 1988,
+            "p75": 2225,
+            "iqr": 237,
+            "mean": 2137
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 8,
+            "p75": 10,
+            "iqr": 2,
+            "mean": 9.333333333333334
+          },
+          "cache_read_tokens": {
+            "median": 50600,
+            "p25": 49075.5,
+            "p75": 68465,
+            "iqr": 19389.5,
+            "mean": 61493.666666666664
+          },
+          "cache_write_tokens": {
+            "median": 15423,
+            "p25": 13655.5,
+            "p75": 15788,
+            "iqr": 2132.5,
+            "mean": 14488
+          },
+          "total_input_tokens": {
+            "median": 66761,
+            "p25": 63104,
+            "p75": 84263,
+            "iqr": 21159,
+            "mean": 75991
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 3,
+            "iqr": 1.5,
+            "mean": 2.3333333333333335
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 19.522,
+            "p25": 16.015,
+            "p75": 20.262999999999998,
+            "iqr": 4.2479999999999976,
+            "mean": 17.677999999999997
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.75,
+            "p75": 2,
+            "iqr": 0.25,
+            "mean": 1.8333333333333333
+          }
+        },
+        "pareto_score_cost": true,
+        "pareto_score_time": false
+      },
+      "claude-sonnet-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.31916540000000004,
+        "cost_per_success_usd": 0.10638846666666668,
+        "time_per_success_s": 20.079666666666668,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "javascript_tool": 8,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 20.76,
+            "p25": 19.3715,
+            "p75": 21.128,
+            "iqr": 1.756499999999999,
+            "mean": 20.079666666666668
+          },
+          "first_tool_s": {
+            "median": 1.419,
+            "p25": 1.373,
+            "p75": 1.4365,
+            "iqr": 0.06350000000000011,
+            "mean": 1.3999999999999997
+          },
+          "api_s": {
+            "median": 18.17,
+            "p25": 16.5995,
+            "p75": 18.552500000000002,
+            "iqr": 1.953000000000003,
+            "mean": 17.378
+          },
+          "cost_usd": {
+            "median": 0.09842409999999999,
+            "p25": 0.09395604999999999,
+            "p75": 0.1148387,
+            "iqr": 0.020882650000000016,
+            "mean": 0.10638846666666668
+          },
+          "tool_calls": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 5,
+            "iqr": 0.5,
+            "mean": 4.666666666666667
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 6,
+            "p25": 5.5,
+            "p75": 6,
+            "iqr": 0.5,
+            "mean": 5.666666666666667
+          },
+          "output_tokens": {
+            "median": 2660,
+            "p25": 2364,
+            "p75": 2686.5,
+            "iqr": 322.5,
+            "mean": 2480.3333333333335
+          },
+          "input_tokens": {
+            "median": 12,
+            "p25": 11,
+            "p75": 12,
+            "iqr": 1,
+            "mean": 11.333333333333334
+          },
+          "cache_read_tokens": {
+            "median": 83313,
+            "p25": 81896.5,
+            "p75": 85417,
+            "iqr": 3520.5,
+            "mean": 83771.33333333333
+          },
+          "cache_write_tokens": {
+            "median": 17242,
+            "p25": 15473,
+            "p75": 20592.5,
+            "iqr": 5119.5,
+            "mean": 18296.333333333332
+          },
+          "total_input_tokens": {
+            "median": 104775,
+            "p25": 99485.5,
+            "p75": 106020.5,
+            "iqr": 6535,
+            "mean": 102079
+          },
+          "thinking_blocks": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 21.479,
+            "p25": 18.689999999999998,
+            "p75": 29.7395,
+            "iqr": 11.049500000000002,
+            "mean": 25.126666666666665
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/low": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5857240000000001,
+        "cost_per_success_usd": 0.19524133333333338,
+        "time_per_success_s": 14.774666666666667,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "javascript_tool": 3,
+          "batch": 1,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 13.951,
+            "p25": 13.767,
+            "p75": 15.3705,
+            "iqr": 1.6035000000000004,
+            "mean": 14.774666666666667
+          },
+          "first_tool_s": {
+            "median": 2.065,
+            "p25": 2.053,
+            "p75": 2.1624999999999996,
+            "iqr": 0.10949999999999971,
+            "mean": 2.122
+          },
+          "api_s": {
+            "median": 12.512,
+            "p25": 12.4,
+            "p75": 13.486,
+            "iqr": 1.0860000000000003,
+            "mean": 13.086666666666668
+          },
+          "cost_usd": {
+            "median": 0.19411840000000002,
+            "p25": 0.19067470000000003,
+            "p75": 0.19924650000000002,
+            "iqr": 0.00857179999999999,
+            "mean": 0.19524133333333338
+          },
+          "tool_calls": {
+            "median": 3,
+            "p25": 3,
+            "p75": 3.5,
+            "iqr": 0.5,
+            "mean": 3.3333333333333335
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0.5,
+            "iqr": 0.5,
+            "mean": 0.3333333333333333
+          },
+          "turns": {
+            "median": 4,
+            "p25": 4,
+            "p75": 4.5,
+            "iqr": 0.5,
+            "mean": 4.333333333333333
+          },
+          "output_tokens": {
+            "median": 1310,
+            "p25": 1308.5,
+            "p75": 1396,
+            "iqr": 87.5,
+            "mean": 1366.3333333333333
+          },
+          "input_tokens": {
+            "median": 6,
+            "p25": 6,
+            "p75": 7,
+            "iqr": 1,
+            "mean": 6.666666666666667
+          },
+          "cache_read_tokens": {
+            "median": 43513,
+            "p25": 42484,
+            "p75": 48012.5,
+            "iqr": 5528.5,
+            "mean": 45826.666666666664
+          },
+          "cache_write_tokens": {
+            "median": 19243,
+            "p25": 19170,
+            "p75": 20212,
+            "iqr": 1042,
+            "mean": 19840.333333333332
+          },
+          "total_input_tokens": {
+            "median": 64700,
+            "p25": 62629,
+            "p75": 68231.5,
+            "iqr": 5602.5,
+            "mean": 65673.66666666667
+          },
+          "thinking_blocks": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 31.1,
+            "p25": 30.768500000000003,
+            "p75": 33.548,
+            "iqr": 2.7794999999999987,
+            "mean": 32.511
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.5,
+            "p75": 2,
+            "iqr": 0.5,
+            "mean": 1.6666666666666667
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": true
+      },
+      "claude-opus-5-6/medium": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.5063666,
+        "cost_per_success_usd": 0.16878886666666668,
+        "time_per_success_s": 15.781666666666666,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "javascript_tool": 5,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 16.704,
+            "p25": 15.119,
+            "p75": 16.9055,
+            "iqr": 1.7865000000000002,
+            "mean": 15.781666666666666
+          },
+          "first_tool_s": {
+            "median": 2.042,
+            "p25": 2.0244999999999997,
+            "p75": 2.1055,
+            "iqr": 0.0810000000000004,
+            "mean": 2.0726666666666667
+          },
+          "api_s": {
+            "median": 15.069,
+            "p25": 13.5135,
+            "p75": 15.374,
+            "iqr": 1.8605,
+            "mean": 14.235333333333335
+          },
+          "cost_usd": {
+            "median": 0.1634228,
+            "p25": 0.1605567,
+            "p75": 0.174338,
+            "iqr": 0.013781299999999996,
+            "mean": 0.16878886666666668
+          },
+          "tool_calls": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 4,
+            "iqr": 0.5,
+            "mean": 3.6666666666666665
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 5,
+            "iqr": 0.5,
+            "mean": 4.666666666666667
+          },
+          "output_tokens": {
+            "median": 1559,
+            "p25": 1401,
+            "p75": 1581.5,
+            "iqr": 180.5,
+            "mean": 1468.6666666666667
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 7,
+            "p75": 8,
+            "iqr": 1,
+            "mean": 7.333333333333333
+          },
+          "cache_read_tokens": {
+            "median": 54193,
+            "p25": 46463.5,
+            "p75": 55309.5,
+            "iqr": 8846,
+            "mean": 49784.333333333336
+          },
+          "cache_write_tokens": {
+            "median": 16349,
+            "p25": 15402,
+            "p75": 17040.5,
+            "iqr": 1638.5,
+            "mean": 16178.666666666666
+          },
+          "total_input_tokens": {
+            "median": 68656,
+            "p25": 61872.5,
+            "p75": 71411,
+            "iqr": 9538.5,
+            "mean": 65970.33333333333
+          },
+          "thinking_blocks": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 27.815,
+            "p25": 23.6655,
+            "p75": 27.8675,
+            "iqr": 4.201999999999998,
+            "mean": 25.08366666666667
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 2,
+            "p75": 2,
+            "iqr": 0,
+            "mean": 2
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      },
+      "claude-opus-5-6/high": {
+        "n": 3,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "timeouts": 0,
+        "total_cost_usd": 0.49263440000000003,
+        "cost_per_success_usd": 0.16421146666666667,
+        "time_per_success_s": 16.368,
+        "tool_calls_by_tool": {
+          "navigate": 3,
+          "javascript_tool": 6,
+          "tabs_close_mcp": 3
+        },
+        "metrics": {
+          "wall_s": {
+            "median": 16.858,
+            "p25": 15.416,
+            "p75": 17.564999999999998,
+            "iqr": 2.1489999999999974,
+            "mean": 16.368
+          },
+          "first_tool_s": {
+            "median": 2.085,
+            "p25": 2.0685000000000002,
+            "p75": 2.1654999999999998,
+            "iqr": 0.09699999999999953,
+            "mean": 2.127666666666667
+          },
+          "api_s": {
+            "median": 15.41,
+            "p25": 14.0775,
+            "p75": 15.946,
+            "iqr": 1.8684999999999992,
+            "mean": 14.879
+          },
+          "cost_usd": {
+            "median": 0.172075,
+            "p25": 0.1515105,
+            "p75": 0.1808442,
+            "iqr": 0.029333700000000018,
+            "mean": 0.16421146666666667
+          },
+          "tool_calls": {
+            "median": 4,
+            "p25": 3.5,
+            "p75": 4.5,
+            "iqr": 1,
+            "mean": 4
+          },
+          "screenshots": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "screenshot_actions": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "batch_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "turns": {
+            "median": 5,
+            "p25": 4.5,
+            "p75": 5.5,
+            "iqr": 1,
+            "mean": 5
+          },
+          "output_tokens": {
+            "median": 1652,
+            "p25": 1527.5,
+            "p75": 1710.5,
+            "iqr": 183,
+            "mean": 1608
+          },
+          "input_tokens": {
+            "median": 8,
+            "p25": 7,
+            "p75": 8,
+            "iqr": 1,
+            "mean": 7.333333333333333
+          },
+          "cache_read_tokens": {
+            "median": 47250,
+            "p25": 44328.5,
+            "p75": 51242.5,
+            "iqr": 6914,
+            "mean": 47964
+          },
+          "cache_write_tokens": {
+            "median": 15702,
+            "p25": 13377.5,
+            "p75": 17429,
+            "iqr": 4051.5,
+            "mean": 15303.666666666666
+          },
+          "total_input_tokens": {
+            "median": 60569,
+            "p25": 59440,
+            "p75": 65757,
+            "iqr": 6317,
+            "mean": 63275
+          },
+          "thinking_blocks": {
+            "median": 1,
+            "p25": 1,
+            "p75": 1,
+            "iqr": 0,
+            "mean": 1
+          },
+          "tool_errors": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "repeated_calls": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "retries_after_error": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "tool_result_kchars": {
+            "median": 21.36,
+            "p25": 17.083,
+            "p75": 26.197,
+            "iqr": 9.114,
+            "mean": 21.733333333333334
+          },
+          "load_other_eval": {
+            "median": 0,
+            "p25": 0,
+            "p75": 0,
+            "iqr": 0,
+            "mean": 0
+          },
+          "load_siblings": {
+            "median": 2,
+            "p25": 1.75,
+            "p75": 2,
+            "iqr": 0.25,
+            "mean": 1.8333333333333333
+          }
+        },
+        "pareto_score_cost": false,
+        "pareto_score_time": false
+      }
+    }
+  },
+  "effort_steps": [
+    {
+      "model": "claude-sonnet-5-6",
+      "from": "low",
+      "to": "medium",
+      "d_mean_score": 0.011111111111111072,
+      "d_pass_rate": 0.05555555555555558,
+      "d_median_cost_usd": 0.037420850000000005,
+      "d_median_wall_s": 7.759499999999996,
+      "d_median_output_tokens": 883,
+      "usd_per_score_point": 0.033678765000000124
+    },
+    {
+      "model": "claude-sonnet-5-6",
+      "from": "medium",
+      "to": "high",
+      "d_mean_score": 0,
+      "d_pass_rate": 0,
+      "d_median_cost_usd": 0.005509250000000021,
+      "d_median_wall_s": 8.4525,
+      "d_median_output_tokens": 571,
+      "usd_per_score_point": null
+    },
+    {
+      "model": "claude-opus-5-6",
+      "from": "low",
+      "to": "medium",
+      "d_mean_score": 0.011111111111111072,
+      "d_pass_rate": 0.05555555555555558,
+      "d_median_cost_usd": -0.004380900000000021,
+      "d_median_wall_s": 2.7055000000000007,
+      "d_median_output_tokens": 3.5,
+      "usd_per_score_point": -0.003942810000000033
+    },
+    {
+      "model": "claude-opus-5-6",
+      "from": "medium",
+      "to": "high",
+      "d_mean_score": 0,
+      "d_pass_rate": 0,
+      "d_median_cost_usd": 0.03845540000000003,
+      "d_median_wall_s": 4.6965,
+      "d_median_output_tokens": 672.5,
+      "usd_per_score_point": null
+    }
+  ]
+}

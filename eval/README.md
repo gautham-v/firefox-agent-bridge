@@ -422,6 +422,19 @@ Sonnet rerun after the typing fix (54 runs, $16.75; "Re-measured again" above): 
 0.991 (17) / 0.970 (15) at low / medium / high, and uitp-no-js 9 of 9. Over both rounds, 26 / 29 /
 32 passes of 36: high still best, low now weakest, and none of the steps is significant.
 
+### Opus 5.6 and Sonnet 5.6 (2026-12-22)
+
+The same six tasks and three rounds on the 5.6 models (108 runs, $30.29 list, no timeouts or infra
+errors), in `results/models-hard/v56/`. Mean score (passes of 18) at low / medium / high:
+Sonnet 5.6 0.989 (17) / 1.000 (18) / 1.000 (18), Opus 5.6 0.989 (17) / 1.000 (18) / 1.000 (18). Mean
+cost per run: Sonnet $0.177 / $0.195 / $0.215, Opus $0.367 / $0.366 / $0.363. Both misses were
+hockey-no-js at low. The 5.5 models were not rerun, and the bridge and Claude Code changed after
+2026-09-30, so the gap to the 5.5 rows is not all the model. The tier is now close to ceiling.
+
+```sh
+node eval/models.mjs --tier hard --configs claude-opus-5-6:low,claude-opus-5-6:medium,claude-opus-5-6:high,claude-sonnet-5-6:low,claude-sonnet-5-6:medium,claude-sonnet-5-6:high --out eval/results/models-hard/v56/runs.jsonl
+```
+
 ## Experiment arms on the hard tier (2026-09-30)
 
 168 runs: Sonnet 5.5 at low and high effort, the 6 hard tasks, 2 rounds, and 7 arms (`none` and one flag each). Each arm has 24 runs. The arms were shuffled together within each round at concurrency 2, and no run timed out, hit a rate limit or needed a retry. List-price spend was $53.10 ($7.18–$7.96 per arm). Main was at `a672d65`, with Firefox restarted on the new extension. The tables are in `results/models-hard/arms/`: `arms-report.md` (`models-arms-report.mjs`, with the numbers it reads from the streams kept in `arms-derived.jsonl`) and `experiments-report.md` (`models-report.mjs`).
